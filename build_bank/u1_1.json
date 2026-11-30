@@ -1,0 +1,244 @@
+[
+  {
+    "q": "¿Qué es un \"bao\" en la estructura de una embarcación?",
+    "options": [
+      "Perfil transversal que une las cuadernas en su parte superior y sirve de base a la cubierta.",
+      "Pieza de gran robustez que, unida a la quilla, termina el barco en la popa.",
+      "Pieza sólida ubicada sobre la quilla, a proa del buque.",
+      "Canto superior de los bordes o costados del casco."
+    ],
+    "correct": 0,
+    "exp": "El bao es la viga transversal que une los extremos superiores de las cuadernas opuestas y sostiene las tablas o placas de la cubierta."
+  },
+  {
+    "q": "¿Cuál es el puño de amura en una vela bermuda o de estay?",
+    "options": [
+      "Puño inferior comprendido entre el pujamen y el gratil, afirmado cerca de la base del palo.",
+      "Puño superior de la vela, donde se hace firme la driza para izarla.",
+      "Puño inferior posterior comprendido entre el pujamen y la baluma.",
+      "Puño en el que va sujeta exclusivamente la escota de la vela."
+    ],
+    "correct": 0,
+    "exp": "El puño de amura une el gratil (borde vertical) con el pujamen (borde inferior). En la mayor se fija junto al pinzote de la botavara; en el foque, a la proa."
+  },
+  {
+    "q": "¿A qué se llama \"carlinga\"?",
+    "options": [
+      "Herraje o encastre estructural donde se asienta y apoya el pie del mástil.",
+      "Abertura practicada en la cubierta por donde atraviesa el palo pasante.",
+      "Cabo o cable regulable que sujeta el palo lateralmente y hacia popa.",
+      "Aparejo inferior que evita que la botavara se eleve por la presión del viento."
+    ],
+    "correct": 0,
+    "exp": "La carlinga es la base o herraje de apoyo del pie del mástil (en la quilla o sobre cubierta). La abertura en cubierta por donde pasa se llama fogonadura."
+  },
+  {
+    "q": "¿Qué son las \"relingas\"?",
+    "options": [
+      "Cabos o nervaduras cosidos en el borde de las velas para insertarse en las ranuras de palos o botavaras.",
+      "Conjunto de orificios practicados en la vela para pasar cabos y reducir paño.",
+      "Tiras de madera, fibra o plástico insertadas en la baluma para darle perfil alar.",
+      "Ojales metálicos reforzados en los puños por donde pasan las escotas y drizas."
+    ],
+    "correct": 0,
+    "exp": "La relinga es el cabo o nervio reforzado cosido a lo largo del gratil o pujamen que corre por dentro de la relinga o relinguero del mástil y de la botavara."
+  },
+  {
+    "q": "¿Cuál de las siguientes velas de proa es de mayor superficie y tamaño?",
+    "options": [
+      "Genoa 1.",
+      "Genoa 3.",
+      "Foque.",
+      "Tormentín."
+    ],
+    "correct": 0,
+    "exp": "El Genoa 1 es la vela de proa de mayor superficie para vientos calmos a moderados. A medida que arrecia el viento se reduce a Genoa 2, 3, Foque y finalmente Tormentín."
+  },
+  {
+    "q": "¿A qué se llama \"botavara\"?",
+    "options": [
+      "Percha horizontal articulada al palo por un pinzote, sobre la que se enverga el pujamen de la mayor.",
+      "Cable de acero que soporta el palo hacia proa y sobre el que se enverga la vela proel.",
+      "Elemento metálico sujeto al casco donde se afirman los obenques y cadenotes.",
+      "Palo vertical principal que sostiene toda la arboladura de la embarcación."
+    ],
+    "correct": 0,
+    "exp": "La botavara es la percha horizontal que se extiende hacia popa desde el mástil, manteniendo extendido el borde inferior (pujamen) de la vela mayor."
+  },
+  {
+    "q": "¿Cómo se llama la propiedad física que permite a un barco sostenerse sobre la superficie del agua?",
+    "options": [
+      "Flotabilidad.",
+      "Estabilidad.",
+      "Navegabilidad.",
+      "Habitabilidad."
+    ],
+    "correct": 0,
+    "exp": "Por el Principio de Arquímedes, la flotabilidad es la fuerza de empuje vertical hacia arriba igual al peso del volumen de agua desalojado por el casco."
+  },
+  {
+    "q": "¿Cómo se denomina al aparejo que cuenta con un solo palo y enverga dos o más velas en proa?",
+    "options": [
+      "Cutter.",
+      "Sloop.",
+      "Queche.",
+      "Yol."
+    ],
+    "correct": 0,
+    "exp": "El aparejo Cutter (cúter) tiene un solo palo y dos velas a proa (foque y trinquetilla). El Sloop lleva solo una vela de proa."
+  },
+  {
+    "q": "¿Cómo definiría usted a la \"jarcia firme\" de un velero?",
+    "options": [
+      "Conjunto de cables de acero fijos (estays y obenques) que sostienen e inmovilizan la arboladura.",
+      "Conjunto de cabos móviles (drizas y escotas) con los que se maniobran y triman las velas.",
+      "Aparejo hidráulico o mecánico mediante el cual se templa la botavara hacia abajo.",
+      "Balcón tubular de proa que sostiene los guardamancebos y candeleros de la banda."
+    ],
+    "correct": 0,
+    "exp": "La jarcia firme (o muerta) son los cables fijos que apuntalan los mástiles: estay proel, popel/patarráez y obenques laterales con sus crucetas."
+  },
+  {
+    "q": "En un aparejo queche, ¿qué nombre recibe el mástil ubicado a popa del palo mayor y delante del timón?",
+    "options": [
+      "Mesana.",
+      "Trinquete.",
+      "Botalón.",
+      "Palo seco."
+    ],
+    "correct": 0,
+    "exp": "En el queche (ketch), el palo más chico situado a popa del mayor (pero a proa del eje del timón) se denomina palo de mesana."
+  },
+  {
+    "q": "¿Cuál de las siguientes afirmaciones respecto a la maniobra del spinnaker (spy) es INCORRECTA?",
+    "options": [
+      "La escota y la braza deben hacerse firmes directamente en cornamusas fijas sin pasar por molinetes.",
+      "El tangón debe orientarse aproximadamente a 90 grados de la dirección del viento aparente.",
+      "La escota que pasa por el extremo del tangón recibe el nombre específico de braza.",
+      "La vela debe conservar una forma simétrica manteniendo ambos puños a la misma altura sobre cubierta."
+    ],
+    "correct": 0,
+    "exp": "Es incorrecta: la braza y la escota de spy soportan enormes tensiones dinámicas y SIEMPRE se manejan a través de motones de reenvío y molinetes con mordazas, nunca trincadas en cornamusas sin control."
+  },
+  {
+    "q": "¿Cuándo se dice que un barco navega a \"un descuartelar\"?",
+    "options": [
+      "Cuando recibe el viento abierto entre la ceñida y el través (aproximadamente a 60° de la proa).",
+      "Cuando recibe el viento perpendicularmente al eje longitudinal de crujía (a 90°).",
+      "Cuando navega con el viento ingresando exactamente por la popa (en popa redonda).",
+      "Cuando navega con el viento entrando entre el través y la aleta (a 120° de la proa)."
+    ],
+    "correct": 0,
+    "exp": "Un descuartelar es el rumbo intermedio entre la ceñida (cerrado al viento, ~45°) y el través (viento a 90°), navegando a unos 60° de la dirección del viento."
+  },
+  {
+    "q": "¿Con qué nombre se identifica a la maniobra durante la cual la POPA del barco atraviesa el eje del viento?",
+    "options": [
+      "Virar en redondo (o trasluchar).",
+      "Virar por avante.",
+      "Bordejar en ceñida.",
+      "Orzar a barlovento."
+    ],
+    "correct": 0,
+    "exp": "Virar en redondo consiste en cambiar de amura pasando la popa por el ojo del viento al derivar. Cuando la proa pasa por el viento se llama virar por avante."
+  },
+  {
+    "q": "¿Qué acción estamos realizando a bordo cuando \"orzamos\"?",
+    "options": [
+      "Dirigir la proa hacia barlovento, cerrando el rumbo hacia la dirección de donde viene el viento.",
+      "Dirigir la proa hacia sotavento, abriendo el rumbo para alejar la proa del viento.",
+      "Cazar las escotas al centro de crujía sin alterar el rumbo del timón.",
+      "Largar amarras para iniciar el desatraque del muelle."
+    ],
+    "correct": 0,
+    "exp": "Orzar es meter el timón para llevar la proa hacia la procedencia del viento. La maniobra contraria es derivar (alejar la proa del viento)."
+  },
+  {
+    "q": "En el lenguaje marinero, ¿qué significa la orden de \"filar\" un cabo o escota?",
+    "options": [
+      "Largar o soltar de manera controlada un cabo bajo tensión para que corra.",
+      "Cobrar o tirar firmemente de un cabo para reducir su longitud útil.",
+      "Hacer firme un cabo dándole vueltas mordidas sobre una cornamusa.",
+      "Cortar un cabo de emergencia utilizando una navaja marinera."
+    ],
+    "correct": 0,
+    "exp": "Filar significa aflojar o dejar correr un cabo que está trabajando bajo tensión de forma progresiva y controlada. Lo opuesto es cazar o cobrar."
+  },
+  {
+    "q": "¿Qué significa que una embarcación a vela navega \"amurada a estribor\"?",
+    "options": [
+      "Que recibe el viento por su banda de estribor, llevando las velas cazadas sobre la banda de babor.",
+      "Que recibe el viento por su banda de babor, llevando las velas cazadas sobre estribor.",
+      "Que el barco navega con el timón permanentemente trabado a la banda de estribor.",
+      "Que la embarcación se encuentra amarrada con cabos de proa a un muelle a estribor."
+    ],
+    "correct": 0,
+    "exp": "La banda de amura es el costado del barco por el cual entra el viento. Amurado a estribor significa que el viento viene por estribor; en consecuencia, botavara y velas van hacia babor."
+  },
+  {
+    "q": "¿Cuál es la función náutica de las drizas y en qué se diferencian de las escotas?",
+    "options": [
+      "Las drizas se utilizan para izar o arriar las velas; las escotas se utilizan para cazarlas o filarlas orientando su ángulo.",
+      "Las drizas orientan el ángulo horizontal de las velas; las escotas sujetan el tope del mástil.",
+      "Las drizas amarran el barco al muelle; las escotas regulan la tensión de los obenques.",
+      "Las drizas son cables fijos de acero; las escotas son cabos de amarre de proa y popa."
+    ],
+    "correct": 0,
+    "exp": "Regla mnemotécnica: Driza para izar (subir la vela al mástil); Escota para orientar y trimar (abrir o cerrar el ángulo respecto al viento)."
+  },
+  {
+    "q": "¿Cómo se llama el cabo que sostiene el peñol de la botavara cuando la vela mayor está arriada para que no caiga sobre la cubierta?",
+    "options": [
+      "Amantillo de botavara.",
+      "Contra de botavara (vang).",
+      "Pajarín de botavara.",
+      "Amante de rizo."
+    ],
+    "correct": 0,
+    "exp": "El amantillo va desde el tope del palo hasta el extremo posterior (peñol) de la botavara, impidiendo que golpee contra la carroza o bañera cuando se arría la mayor."
+  },
+  {
+    "q": "¿Por qué se produce una trasluchada (o trabuchada) involuntaria y qué grave riesgo implica?",
+    "options": [
+      "Por derivar en exceso hasta que el viento entra por la lúa de la vela, lanzando violentamente la botavara de una banda a otra.",
+      "Por orzar demasiado rápido en ceñida, haciendo que el barco quede enfachado.",
+      "Por soltar la driza de la mayor mientras se navega con viento de través.",
+      "Por encallar la quilla en un banco de arena navegando a motor."
+    ],
+    "correct": 0,
+    "exp": "En popa redonda, un descuido en el timón o una ola puede hacer que el viento tome la mayor por detrás (por la lúa), cruzando la botavara con violencia incontrolada, pudiendo golpear tripulantes o romper la jarcia."
+  },
+  {
+    "q": "¿Qué significa navegar en la modalidad llamada \"a orejas de burro\"?",
+    "options": [
+      "Navegar en popa redonda con la vela mayor abierta hacia una banda y el foque abierto hacia la banda opuesta.",
+      "Navegar con dos anclas de capa simultáneas para frenar el barco durante un temporal.",
+      "Navegar en ceñida con ambas velas flameando sueltas para perder velocidad.",
+      "Navegar a motor con las dos palas del timón colocadas en ángulos divergentes."
+    ],
+    "correct": 0,
+    "exp": "Navegar a orejas de burro (wing on wing) es llevar en popa la mayor a una banda y la vela de proa (foque o genoa atangonado) a la banda contraria para que ambas reciban viento limpio."
+  },
+  {
+    "q": "¿Qué es la \"estrapada\" de un barco?",
+    "options": [
+      "La inercia o envión que conserva la embarcación desplazándose en el agua tras haber cortado la propulsión.",
+      "La inclinación lateral permanente del casco producida por la fuerza del viento en las velas.",
+      "La vibración que produce la pala del timón cuando el flujo de agua se desprende en turbulencia.",
+      "El cabo que une el ancla con la cadena en el fondo del pozo de fondeo."
+    ],
+    "correct": 0,
+    "exp": "La estrapada es la inercia del barco en movimiento. Conocer la estrapada propia es crucial para calcular distancias de detención al fondear o atracar al muelle."
+  },
+  {
+    "q": "¿Hacia qué dirección tiende a desviar su rumbo un velero bien diseñado y equilibrado si se suelta la caña del timón?",
+    "options": [
+      "Tiende suavemente a orzar (aproarse hacia el viento), deteniéndose por seguridad.",
+      "Tiende fuertemente a derivar (alejarse del viento), acelerando en popa.",
+      "Mantiene el rumbo en línea recta invariable sin importar la fuerza del viento.",
+      "Comienza a girar en círculos continuos de 360 grados hacia sotavento."
+    ],
+    "correct": 0,
+    "exp": "Por seguridad náutica, los veleros se diseñan ligeramente 'ardientes' (centro vélico levemente a popa del centro de deriva): si el timonel cae al agua o suelta la caña, el barco orza al viento y se frena solo."
+  }
+]

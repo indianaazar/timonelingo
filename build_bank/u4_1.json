@@ -1,0 +1,200 @@
+[
+  {
+    "q": "Navegamos a rumbo Oeste (270°). Si sopla un viento del Sur puro (180°), ¿por qué sector de la embarcación recibiremos el viento?",
+    "options": [
+      "Por la banda de babor (a 90° de la proa).",
+      "Por la banda de estribor.",
+      "Exactamente por la proa.",
+      "Exactamente por la popa."
+    ],
+    "correct": 0,
+    "exp": "Si la proa apunta al Oeste (270°), el Norte queda por el costado de estribor (derecha) y el Sur queda por el costado de babor (izquierda). Por tanto, el viento Sur entra por babor."
+  },
+  {
+    "q": "¿Cómo se clasifican las nubes en la meteorología náutica según su altura y piso de altitud sobre la superficie terrestre?",
+    "options": [
+      "En cuatro familias: Altas (cirros), Medias (altocúmulos), Bajas (estratos) y de Desarrollo Vertical (cúmulos y cumulonimbos).",
+      "Únicamente por su color en nubes blancas de buen tiempo y nubes negras de tormenta.",
+      "Por su velocidad de desplazamiento horizontal medida con anemómetro.",
+      "En nubes marítimas de agua salada y nubes continentales de agua dulce."
+    ],
+    "correct": 0,
+    "exp": "La OMM clasifica los 10 géneros de nubes en pisos de altura: Altas (> 6.000 m), Medias (2.000 a 6.000 m), Bajas (< 2.000 m) y de Desarrollo Vertical (con bases bajas y cimas que superan los 12.000 m)."
+  },
+  {
+    "q": "¿Qué son las \"isobaras\" representadas en las cartas y mapas de pronóstico meteorológico?",
+    "options": [
+      "Líneas continuas que unen puntos geográficos que tienen exactamente la misma presión atmosférica reducida al nivel del mar.",
+      "Líneas que unen puntos con idéntica temperatura del agua en superficie.",
+      "Líneas que marcan las zonas de igual profundidad y relieve submarino.",
+      "Líneas que delimitan las áreas protegidas de fondeo para buques deportivos."
+    ],
+    "correct": 0,
+    "exp": "Las isobaras (iso = igual, baros = presión) delimitan los centros de alta presión (anticiclones) y baja presión (ciclones/depresiones). Cuanto más juntas están las isobaras, mayor es el gradiente de presión y más fuerte es el viento."
+  },
+  {
+    "q": "En el hemisferio Sur, ¿cómo circulan los vientos alrededor de un centro de alta presión o \"anticiclón\"?",
+    "options": [
+      "Giran en sentido antihorario (contrario a las agujas del reloj) y divergen saliendo hacia el exterior.",
+      "Giran en sentido horario convergiendo hacia el centro del sistema.",
+      "Ascienden verticalmente en espiral recta sin girar en plano horizontal.",
+      "Soplan siempre en línea recta desde el Este hacia el Oeste."
+    ],
+    "correct": 0,
+    "exp": "Por el efecto Coriolis, en el hemisferio Sur la circulación es opuesta al hemisferio Norte: en los anticiclones (alta presión) el viento gira en sentido antihorario hacia afuera; en las bajas presiones gira en sentido horario hacia adentro."
+  },
+  {
+    "q": "¿Qué características presentan las nubes del género \"cirrus\" (cirros)?",
+    "options": [
+      "Son nubes altas (más de 6.000 m de altura), delgadas y de aspecto fibroso o plumoso, compuestas íntegramente por diminutos cristales de hielo.",
+      "Son nubes bajas y densas cargadas de lluvia torrencial continua.",
+      "Son nieblas densas que se forman a ras de la superficie del agua en días calurosos.",
+      "Son nubes tormentosas oscuras que producen descargas eléctricas y granizo."
+    ],
+    "correct": 0,
+    "exp": "Los cirros son nubes altas formadas por cristales de hielo. Si comienzan a espesarse formando cirrostratos con halo alrededor del sol o la luna, suelen ser el primer aviso de la aproximación de un frente cálido con mal tiempo en 24-48 horas."
+  },
+  {
+    "q": "¿Cuál es la nube de mayor desarrollo vertical y la más temida en la navegación por sus violentas ráfagas y chubascos?",
+    "options": [
+      "Cumulonimbus (cumulonimbo).",
+      "Altocumulus.",
+      "Stratocumulus.",
+      "Nimbostratus."
+    ],
+    "correct": 0,
+    "exp": "El cumulonimbus es la clásica nube de tormenta con forma de yunque o torre gigante. Produce violentas turbulencias, ráfagas descendentes repentinas (microbursts), chaparrones intensos, actividad eléctrica y granizo."
+  },
+  {
+    "q": "¿Qué es el viento \"terral\" y en qué circunstancias horarias se manifiesta en las zonas costeras?",
+    "options": [
+      "Es una brisa térmica que sopla desde la tierra hacia el agua durante la noche y primeras horas de la mañana al enfriarse la costa más rápido que el río.",
+      "Es un temporal violento de lluvia continua que dura más de cuatro días seguidos.",
+      "Es la brisa diurna fresca que ingresa desde el mar abierto hacia la playa por la tarde.",
+      "Es una corriente marina ascendente provocada por la pleamar astronómica."
+    ],
+    "correct": 0,
+    "exp": "De noche, la tierra pierde calor rápidamente por radiación mientras el agua conserva su temperatura. El aire sobre el agua asciende y el aire más frío y denso de la tierra se desplaza hacia el río/mar: es el terral nocturno."
+  },
+  {
+    "q": "¿De qué cuadrante geográfico proviene el viento característico del Río de la Plata denominado \"Pampero\"?",
+    "options": [
+      "Del cuadrante Sudoeste (SW), originado por un frente frío que avanza desde la Patagonia.",
+      "Del cuadrante Sudeste (SE), impulsado por bajas presiones atlánticas cálidas.",
+      "Del cuadrante Noreste (NE), trayendo aire húmedo y caluroso del Brasil.",
+      "Del cuadrante Noroeste (NW), soplando como viento suave de buen tiempo."
+    ],
+    "correct": 0,
+    "exp": "El Pampero es un frente frío polar que avanza del SW a través de las pampas. Llega de golpe con ráfagas violentas iniciales, descenso brusco de temperatura, rotación del viento y bajante en el Río de la Plata."
+  },
+  {
+    "q": "¿En qué unidad de medida se registra y publica oficialmente la presión atmosférica en las cartas del tiempo y partes náuticos?",
+    "options": [
+      "Hectopascales (hPa) o Milibares (mbar), siendo 1.013,25 hPa el valor normal estándar a nivel del mar.",
+      "Milímetros cúbicos de mercurio diluido en alcohol etílico.",
+      "Grados de fuerza de la escala centígrada náutica.",
+      "Nudos de presión estática por metro cuadrado de vela."
+    ],
+    "correct": 0,
+    "exp": "1 hectopascal (hPa) equivale exactamente a 1 milibar (mbar). La presión estándar a nivel del mar bajo condiciones normales de atmósfera ISA es de 1013,25 hPa."
+  },
+  {
+    "q": "¿Cuáles son las dos magnitudes vectoriales con las que se mide y describe formalmente el viento?",
+    "options": [
+      "Dirección (de dónde viene, en grados o puntos cardinales) e Intensidad (velocidad, en nudos o km/h).",
+      "Temperatura y densidad del aire seco.",
+      "Humedad relativa ambiente y coeficiente de evaporación.",
+      "Presión atmosférica y grado de turbulencia térmica."
+    ],
+    "correct": 0,
+    "exp": "El viento es un vector: se identifica por su procedencia (dirección de donde sopla, ej. viento del SW) y su fuerza o velocidad de avance (intensidad en nudos o Beaufort)."
+  },
+  {
+    "q": "Los fenómenos meteorológicos en la troposfera se generan principalmente por la interacción de tres factores básicos: ¿cuáles?",
+    "options": [
+      "Temperatura, Presión atmosférica y Humedad ambiente.",
+      "Salinidad del agua, fuerza centrífuga terrestre y fases de la Luna.",
+      "Profundidad del lecho del río, radiación solar y magnetismo polar.",
+      "Declinación magnética, rumbo del barco y velocidad de corriente."
+    ],
+    "correct": 0,
+    "exp": "La variación del calor (temperatura) produce diferencias de densidad en el aire (presión), originando el viento, y la evaporación del agua (humedad) genera las nubes, nieblas y precipitaciones."
+  },
+  {
+    "q": "¿Qué instrumento meteorológico mide el porcentaje de humedad relativa que contiene el aire?",
+    "options": [
+      "El higrómetro.",
+      "El barómetro aneroide.",
+      "El anemómetro de molinete.",
+      "El pirómetro de radiación."
+    ],
+    "correct": 0,
+    "exp": "El higrómetro mide la humedad relativa (0% aire seco a 100% aire saturado). Una humedad cercana al 100% con descenso de temperatura suele anunciar la formación inminente de nieblas o lloviznas."
+  },
+  {
+    "q": "¿Con qué instrumento náutico se mide la presión que ejerce la masa de aire sobre la superficie terrestre?",
+    "options": [
+      "Con el barómetro (aneroide o electrónico).",
+      "Con el escandallo náutico.",
+      "Con el termómetro de bulbo húmedo.",
+      "Con la pínula de marcación."
+    ],
+    "correct": 0,
+    "exp": "El barómetro mide la presión atmosférica instantánea. El barógrafo es el instrumento que registra la curva gráfica en el tiempo, fundamental para detectar tendencias de subida o caída bárica."
+  },
+  {
+    "q": "Si en la mesa de cartas observamos que el barómetro desciende con rapidez hasta 1.000 hPa o cae más de 2 hPa por hora, ¿qué pronóstico debe esperarse?",
+    "options": [
+      "Casi con seguridad habrá un temporal o un empeoramiento severo de las condiciones del tiempo en pocas horas.",
+      "Continuará el tiempo calmo y soleado con vientos variables suaves.",
+      "Habrá una pleamar astronómica extraordinaria sin viento perceptible.",
+      "No tiene relevancia alguna por encontrarse dentro de los valores promedio normales."
+    ],
+    "correct": 0,
+    "exp": "La caída veloz del barómetro (más de 1 a 2 hPa por hora) o un registro por debajo de 1.000 hPa es el anuncio inequívoco de la llegada inminente de una profunda depresión o frente de tormenta."
+  },
+  {
+    "q": "¿Qué forma y aspecto característico presentan las nubes oscuras de base baja que preceden a la línea de avance del Pampero?",
+    "options": [
+      "Una franja oscura horizontal continua en forma de cigarro o rodillo negro que barre el horizonte.",
+      "Pequeños copos blancos algodonosos dispersos sin sombras en la base.",
+      "Un manto translúcido blanquecino que genera un aro luminoso alrededor del sol.",
+      "Formaciones nubosas en espiral ascendente de color dorado brillante."
+    ],
+    "correct": 0,
+    "exp": "El frente de ráfagas del Pampero viene precedido por el 'cigarro' o rodillo nuboso (arcus). Su llegada desata el 'pampero sucio', con ráfagas violentas iniciales, polvo y chubascos tempestuosos."
+  },
+  {
+    "q": "¿Qué efectos meteorológicos e hidrológicos genera el fenómeno de la \"Sudestada\" en el Río de la Plata?",
+    "options": [
+      "Vientos persistentes y fuertes del Sudeste (SE) con lloviznas que frenan el desagüe natural del río, provocando crecidas extraordinarias e inundaciones ribereñas.",
+      "Viento seco y frío que vacía el río dejando todos los canales en seco.",
+      "Cielo completamente despejado con temperaturas extremas superiores a 40°C.",
+      "Ráfagas cortas del Norte de menos de quince minutos de duración."
+    ],
+    "correct": 0,
+    "exp": "La Sudestada combina un anticiclón en el Atlántico Sur y una baja presión en el continente. El viento persistente del SE empuja el agua oceánica hacia el estuario frenando los ríos Paraná y Uruguay, causando crecidas de varios metros."
+  },
+  {
+    "q": "¿Cómo se denomina a la brisa fresca diurna que comienza a soplar desde el río o mar hacia la tierra firme después de la calma del mediodía?",
+    "options": [
+      "Virazón.",
+      "Terral.",
+      "Pampero.",
+      "Zonda."
+    ],
+    "correct": 0,
+    "exp": "Durante el día, el sol calienta la tierra más rápido que el agua. El aire sobre la costa asciende por convección térmica y el aire fresco sobre el agua entra hacia la tierra: es la virazón diurna."
+  },
+  {
+    "q": "¿Cómo se llama la escala visual internacional graduada de 0 a 12 que clasifica la fuerza del viento por su efecto sobre el estado de la superficie del mar?",
+    "options": [
+      "Escala Beaufort.",
+      "Escala Richter.",
+      "Escala Fujita.",
+      "Escala Saffir-Simpson."
+    ],
+    "correct": 0,
+    "exp": "La Escala de Beaufort, ideada en 1805 por Sir Francis Beaufort, clasifica el viento desde fuerza 0 (calma chicha, mar espejo) hasta fuerza 12 (huracán, vientos superiores a 64 nudos con olas descomunales)."
+  }
+]

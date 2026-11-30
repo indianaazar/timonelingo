@@ -1,0 +1,189 @@
+[
+  {
+    "q": "Si un tripulante cae accidentalmente al agua en navegación, ¿qué conducta debe adoptar para maximizar su supervivencia?",
+    "options": [
+      "Tranquilizarse, adoptar posición fetal de conservación de calor y gastar la menor energía posible esperando el rescate.",
+      "Nadar con todas sus fuerzas para intentar alcanzar a nado el velero en marcha.",
+      "Quitarse inmediatamente toda la ropa y los zapatos para flotar con mayor ligereza.",
+      "Bucear reiteradamente por debajo de las olas para evitar el choque del viento."
+    ],
+    "correct": 0,
+    "exp": "El pánico y el esfuerzo de nadar aceleran el agotamiento y la pérdida de calor corporal. Se debe adoptar la posición HELP (posición fetal protegiendo pecho e ingle) y flotar con el chaleco colocado."
+  },
+  {
+    "q": "¿A qué se llama la maniobra de \"capear a palo seco\" durante un temporal severo?",
+    "options": [
+      "Arriar todas las velas y dejar que el barco derive libremente buscando su equilibrio natural frente al viento y las olas.",
+      "Navegar a máxima velocidad con viento en popa utilizando únicamente el foque tormentín.",
+      "Fondear con dos anclas de respeto y apagar el motor en aguas de gran profundidad.",
+      "Amarrar el timón a la vía y colocar las defensas plásticas a lo largo de ambas bandas."
+    ],
+    "correct": 0,
+    "exp": "Capear a palo seco consiste en quitar todo el paño (arriar todas las velas) cuando el viento supera la capacidad de las velas de tormenta, dejando que el casco derive libremente al socaire del oleaje."
+  },
+  {
+    "q": "En navegación a vela con mal tiempo, con el timón amarrado en posición de orzar, la mayor cazada a crujía y el foque acuartelado a barlovento, ¿qué maniobra realiza el barco?",
+    "options": [
+      "Está a la capa (capeando), avanzando a mínima velocidad y amortiguando las olas.",
+      "Está corriendo el temporal hacia aguas abiertas.",
+      "Está realizando una virada en redondo de emergencia.",
+      "Está garreando sobre su propio quillote de deriva."
+    ],
+    "correct": 0,
+    "exp": "Ponerse a la capa equilibra dos fuerzas opuestas: el foque acuartelado tiende a derivar el barco y la mayor cazada con timón a orzar lo aproa, manteniéndolo casi detenido y muy estable frente al temporal."
+  },
+  {
+    "q": "¿Cómo se denomina a la maniobra de navegar con el barco gobernando en la misma dirección hacia donde se desplaza el temporal?",
+    "options": [
+      "Correr el temporal.",
+      "Capear el temporal.",
+      "Enfachar a la vía.",
+      "Bordejar en ceñida."
+    ],
+    "correct": 0,
+    "exp": "Correr el temporal es navegar a favor del viento y de las olas (recibiéndolos por la popa o la aleta), requiriendo timoneles expertos para no atravesarse al mar y evitar la vuelta de campana."
+  },
+  {
+    "q": "¿Cuáles son las dos velas específicas de tormenta confeccionadas en paño muy reforzado y de reducida superficie?",
+    "options": [
+      "Mayor de capa y tormentín.",
+      "Genoa 1 y Spinnaker.",
+      "Foque 2 y vela de estay.",
+      "Mesana y botalón."
+    ],
+    "correct": 0,
+    "exp": "Para vientos muy duros se envergan velas de tormenta: el tormentín a proa (en sustitución del foque) y la mayor de capa (en sustitución de la vela mayor habitual)."
+  },
+  {
+    "q": "¿Qué son los \"andariveles\" en la cubierta de un barco y cuál es su función de seguridad?",
+    "options": [
+      "Cables de acero o cinchas resistentes tendidos de proa a popa para enganchar las líneas de vida de los arneses de seguridad.",
+      "Cabos de cáñamo utilizados exclusivamente para atracar el velero al muelle.",
+      "Redes ubicadas bajo el botalón de proa para izar las velas enrollables.",
+      "Escaleras de gato de cabo utilizadas para subir al mástil en caso de avería."
+    ],
+    "correct": 0,
+    "exp": "Los andariveles (líneas de vida) recorren los pasillos de cubierta de proa a popa, permitiendo que la tripulación se desplace enganchada con su arnés de seguridad sin riesgo de caer al agua."
+  },
+  {
+    "q": "¿En qué tipo de embarcaciones deportivas es obligatorio que todos los tripulantes lleven colocado permanentemente el chaleco salvavidas?",
+    "options": [
+      "En veleros de orza tumbables y en situaciones de riesgo, navegación nocturna o mal tiempo.",
+      "Únicamente en yates oceánicos de más de 20 metros de eslora.",
+      "Exclusivamente durante la maniobra de atraque en marinas privadas.",
+      "Solo cuando la embarcación se encuentra fondeada sin máquina."
+    ],
+    "correct": 0,
+    "exp": "En barcos de orza abierta (dinghies) propensos a darse vuelta y en cualquier embarcación bajo condiciones de visibilidad reducida o temporal, el uso del chaleco salvavidas es obligatorio y permanente."
+  },
+  {
+    "q": "¿Qué elemento de salvamento obligatorio debe llevar adosada una boya luminosa de autoencendido para rescates nocturnos?",
+    "options": [
+      "El salvavidas circular.",
+      "El ancla de respeto del pozo de proa.",
+      "El bote auxiliar (chinchorro).",
+      "La caña de emergencia del timón."
+    ],
+    "correct": 0,
+    "exp": "El salvavidas circular debe llevar unida una boya luminosa autoencendible (que se activa al entrar en contacto con el agua) para que el náufrago y el barco puedan localizarlo en la oscuridad."
+  },
+  {
+    "q": "En la maniobra de Hombre al Agua (HAA), ¿cuál es la tarea fundamental asignada al tripulante designado como vigía?",
+    "options": [
+      "No perder de vista a la persona caída bajo ningún concepto, señalándola continuamente con el brazo extendido.",
+      "Arriar inmediatamente la vela mayor sin esperar órdenes del timonel.",
+      "Poner el motor en marcha a máxima velocidad hacia popa.",
+      "Bajar el bote auxiliar al agua de inmediato sin amarra."
+    ],
+    "correct": 0,
+    "exp": "En el agua, una cabeza humana desaparece fácilmente entre el oleaje a pocos metros. El vigía tiene como única e indelegable misión apuntar con el dedo y no apartar jamás sus ojos de la víctima."
+  },
+  {
+    "q": "Al aproximarse al náufrago para subirlo a bordo en la maniobra de Hombre al Agua a vela, ¿cómo debe presentarse el barco respecto al viento?",
+    "options": [
+      "Aproximarse casi enfachado (proa al viento) para detener la arrancada por completo y dejar al náufrago por la banda de sotavento.",
+      "Aproximarse a toda velocidad con viento de popa redonda.",
+      "Pasar por encima del náufrago con el quillote levantado.",
+      "Dar marcha atrás rápida con la hélice girando a su lado."
+    ],
+    "correct": 0,
+    "exp": "El barco debe llegar casi enfachado (filando escotas) para perder toda arrancada justo al lado del náufrago, dejándolo a sotavento con el francobordo resguardado y la hélice detenida."
+  },
+  {
+    "q": "¿Cuál es la primera acción INMEDIATA del timonel al escuchar la voz de alerta de \"¡Hombre al agua!\" en un barco a motor o velero con máquina?",
+    "options": [
+      "Girar el timón hacia la misma banda por donde cayó la persona para separar la popa y la hélice, lanzar el salvavidas circular y poner motor en neutro.",
+      "Meter el timón a la banda opuesta acelerando a fondo para alejarse.",
+      "Dar marcha atrás inmediata a fondo sin mirar a popa.",
+      "Apagar todas las luces de navegación para escuchar los gritos de auxilio."
+    ],
+    "correct": 0,
+    "exp": "Al caer el timón a la banda de la caída, la popa y la hélice giran hacia el lado opuesto, alejándose del cuerpo del náufrago para evitar cortes mortales con la pala de la hélice."
+  },
+  {
+    "q": "¿En qué consiste la clásica maniobra de retorno de \"Boutakov\" recomendada para volver sobre las aguas hacia un hombre al agua?",
+    "options": [
+      "Meter el timón a la banda de la caída hasta desviar el rumbo 70°, y luego meter todo el timón a la banda opuesta para salir en el rumbo exactamente recíproco (180° invertido).",
+      "Girar 360 grados en círculo cerrado continuo a máxima velocidad.",
+      "Dar marcha atrás en línea recta hasta encontrar el salvavidas.",
+      "Frenar el barco con el ancla de mar y esperar a que la corriente acerque al náufrago."
+    ],
+    "correct": 0,
+    "exp": "La maniobra de Boutakov (o Scharnow) es el método geométrico más seguro para invertir el rumbo 180° y navegar exactamente sobre la estela anterior donde se encuentra el hombre al agua."
+  },
+  {
+    "q": "¿Qué es la \"hipotermia\" y por qué representa el mayor peligro mortal para una persona en el agua?",
+    "options": [
+      "El descenso crítico de la temperatura corporal central por debajo de los 35°C, que provoca pérdida de conciencia y paro cardiorrespiratorio.",
+      "La deshidratación severa por ingestión accidental de agua salada.",
+      "La asfixia producida por inhalación de agua en los pulmones.",
+      "La fatiga muscular temporaria provocada por nadar contra la corriente."
+    ],
+    "correct": 0,
+    "exp": "El agua enfría el cuerpo humano 25 veces más rápido que el aire. Por debajo de los 35°C de temperatura corporal interna se entra en hipotermia clínica, perdiendo la coordinación y el conocimiento."
+  },
+  {
+    "q": "¿Cuál es el tratamiento inicial correcto para un tripulante rescatado del agua con signos de hipotermia grave?",
+    "options": [
+      "Retirar la ropa mojada con cuidado sin frotar la piel, envolver en mantas térmicas secas, proteger del viento y calentar pasivamente el tronco.",
+      "Darle masajes vigorosos en los brazos y piernas y administrarle alcohol caliente.",
+      "Sumergirlo inmediatamente en un baño de agua muy caliente a 50°C.",
+      "Hacerlo correr sobre la cubierta para activar la circulación sanguínea."
+    ],
+    "correct": 0,
+    "exp": "Nunca se debe frotar ni calentar bruscamente las extremidades, pues la sangre fría y ácida de la periferia volvería al corazón provocando un paro (shock por recalentamiento). Se recalienta el núcleo corporal de forma pasiva y gradual."
+  },
+  {
+    "q": "Navegando a vela se corta repentinamente un cable de la jarcia fija lateral (obenque de barlovento). ¿Cómo debe maniobrar de inmediato el timonel?",
+    "options": [
+      "Virar o cambiar de amura inmediatamente para que trabaje el obenque sano de la otra banda, aliviando la tensión en el costado dañado.",
+      "Cazar la escota de la mayor al medio y orzar todo lo posible al viento.",
+      "Aumentar la velocidad del motor para que el flujo de aire sostenga el mástil.",
+      "Subir inmediatamente al tope del mástil con un cabo de emergencia."
+    ],
+    "correct": 0,
+    "exp": "El obenque que soporta toda la fuerza es el de barlovento. Si se rompe, se debe virar de inmediato para pasar ese lado a sotavento antes de que el mástil se parta o caiga por falta de sostén."
+  },
+  {
+    "q": "¿Cuáles son las medidas inmediatas para mantener a flote una embarcación averiada que sufre una vía de agua en el casco?",
+    "options": [
+      "Taponar u obturar la rotura con espiches, palletes o mantas, accionar las bombas de achique y navegar lentamente hacia un fondeadero seguro.",
+      "Aumentar la marcha a máxima velocidad para que el planeo levante la proa sobre el agua.",
+      "Arrojar el ancla de fondeo de inmediato en medio del canal de navegación.",
+      "Abrir las válvulas de fondo para equilibrar la presión interna y externa."
+    ],
+    "correct": 0,
+    "exp": "Prioridad absoluta: 1) Localizar y taponar la entrada de agua (con espiches de madera o ropa), 2) Achicar agua de sentina, 3) Comunicar por VHF y 4) Dirigirse a aguas poco profundas o varar intencionadamente si es inevitable."
+  },
+  {
+    "q": "¿Cómo se clasifican las quemaduras que destruyen por completo tanto la epidermis como la dermis y alcanzan la hipodermis y tejidos profundos?",
+    "options": [
+      "Quemaduras de 3° grado.",
+      "Quemaduras de 1° grado.",
+      "Quemaduras de 2° grado.",
+      "Quemaduras de 4° grado superficial."
+    ],
+    "correct": 0,
+    "exp": "Las quemaduras de 1° grado afectan la epidermis (enrojecimiento); las de 2° grado la dermis con ampollas; y las de 3° grado destruyen todas las capas cutáneas hasta la hipodermis, requiriendo atención médica urgente."
+  }
+]

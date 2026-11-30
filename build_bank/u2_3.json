@@ -1,0 +1,134 @@
+[
+  {
+    "q": "¿Cuál es el nudo marinero por excelencia utilizado para formar una \"gaza\" (ojo o lazo fijo) en el extremo de un cabo que no se corre ni se zafa?",
+    "options": [
+      "As de guía.",
+      "Ballestrinque.",
+      "Nudo llano o de rizo.",
+      "Nudo en ocho de tope."
+    ],
+    "correct": 0,
+    "exp": "El As de guía (bowline) crea una gaza fija que no se estrangula bajo grandes esfuerzos de tracción y se desata con suma facilidad una vez aliviada la tensión."
+  },
+  {
+    "q": "En la nomenclatura marinera de cabuyería, ¿qué se define como \"chicote\"?",
+    "options": [
+      "El extremo libre o punta del cabo con el que se maniobra o se confecciona el nudo.",
+      "La parte más larga del cabo que se encuentra fija o no interviene directamente en el nudo.",
+      "El bucle o curvatura que forma el cabo al doblarse sobre sí mismo.",
+      "El carrete plástico donde viene enrollado el cabo de fábrica."
+    ],
+    "correct": 0,
+    "exp": "Las tres partes de un cabo son: el chicote (la punta o extremo libre), el firme (el cuerpo principal o tramo largo), y el seno (el arco o curva que se forma al doblarlo)."
+  },
+  {
+    "q": "¿Qué función cumple un cabo de amarra dispuesto como \"spring de proa\"?",
+    "options": [
+      "Parte desde la proa de la embarcación y se hace firme en un noray o cornamusa del muelle ubicado hacia popa, impidiendo que el barco avance.",
+      "Parte desde la proa y va hacia adelante del muelle impidiendo que el barco retroceda.",
+      "Sale perpendicular desde el centro del casco para mantenerlo pegado al muelle.",
+      "Es un cabo elástico que se utiliza únicamente para fondear en aguas profundas."
+    ],
+    "correct": 0,
+    "exp": "Los springs son amarras diagonales: el spring de proa va hacia atrás (impide que el barco avance hacia adelante); el spring de popa va hacia adelante (impide que el barco retroceda)."
+  },
+  {
+    "q": "Estando abarloado a un muelle, ¿qué nombres reciben respectivamente las amarras perpendiculares, diagonales y longitudinales?",
+    "options": [
+      "Perpendiculares: Travesines; Diagonales: Springs; Longitudinales: Largos de proa y popa.",
+      "Perpendiculares: Springs; Diagonales: Largos; Longitudinales: Coderas.",
+      "Perpendiculares: Drizas; Diagonales: Escotas; Longitudinales: Bozas.",
+      "Perpendiculares: Obenques; Diagonales: Estays; Longitudinales: Amantillos."
+    ],
+    "correct": 0,
+    "exp": "Disposición clásica de amarre: Largos (proel y popel para desplazamiento longitudinal), Travesines (perpendiculares para evitar separación del muelle) y Springs (cruzados para inmovilizar avance o retroceso)."
+  },
+  {
+    "q": "¿Cómo se amarra correctamente un cabo bajo tensión sobre una cornamusa de muelle o cubierta?",
+    "options": [
+      "Se da primero una vuelta redonda completa al pie de la cornamusa, luego varios ochos cruzados y se remata con una vuelta mordida (trinca).",
+      "Se realizan únicamente nudos llanos repetidos sobre el centro del herraje.",
+      "Se enrolla todo el cabo en sentido antihorario sin cruzar los extremos.",
+      "Se ajusta con una abrazadera de acero inoxidable sin realizar vueltas."
+    ],
+    "correct": 0,
+    "exp": "La vuelta redonda absorbe el rozamiento y la fuerza principal; los ochos reparten la tracción y la vuelta final invertida (trinca) muerde el chicote para que no se escape."
+  },
+  {
+    "q": "¿Cómo deben guardarse y estibarse los cabos a bordo para evitar que se \"engalleten\" (se enreden en cocas)?",
+    "options": [
+      "Deshaciendo todos los nudos, enrollándolos en adujas prolijas en el sentido de los cordones y colgándolos en un lugar seco.",
+      "Haciendo nudos corredizos a lo largo de toda su extensión antes de guardarlos.",
+      "Guardándolos mojados y comprimidos en el fondo de la sentina del motor.",
+      "Enrollándolos con alambre de fardo apretado en espiral continua."
+    ],
+    "correct": 0,
+    "exp": "Adujar un cabo es recogerlo en vueltas circulares u ochos limpios. Guardarlos sin nudos y bien adujados asegura que al lanzarlos o usarlos en una emergencia corran libres sin trabarse."
+  },
+  {
+    "q": "¿Para qué maniobras se utiliza comúnmente el nudo \"ballestrinque\" a bordo?",
+    "options": [
+      "Para colgar y fijar defensas a los guardamancebos y amarrar temporalmente a postes, pilotes o norays cilíndricos.",
+      "Para unir las drizas al puño superior de las velas en regatas.",
+      "Para empalmar dos cabos de acero de la jarcia fija dañada.",
+      "Para remolcar buques de gran porte en condiciones de temporal severo."
+    ],
+    "correct": 0,
+    "exp": "El ballestrinque es un nudo de amarre rápido sobre superficies cilíndricas (postes, caños de guardamancebos para defensas). Conviene asegurarlo con un medio cote para que no se zafen si la tensión es intermitente."
+  },
+  {
+    "q": "¿Cuál es la función fundamental del \"nudo en ocho\" (o lasca) en los extremos de escotas y drizas?",
+    "options": [
+      "Servir de nudo de tope para impedir que el cabo se escape accidentalmente por los motones, poleas o pasacabos.",
+      "Unir permanentemente dos cabos de distinto diámetro sometidos a tracción continua.",
+      "Formar una gaza fija en el extremo del cabo de fondeo.",
+      "Disminuir la resistencia a la rotura del cabo en un cincuenta por ciento."
+    ],
+    "correct": 0,
+    "exp": "El nudo en ocho es el nudo de tope por excelencia en náutica: abulta lo suficiente para no pasar por las poleas y molinetes, y no se aprieta de forma destructiva como el nudo simple ordinario."
+  },
+  {
+    "q": "¿Para qué se utiliza el \"nudo llano\" (o de rizo) y cuál es su limitación estricta de seguridad?",
+    "options": [
+      "Sirve para atar los amantes de rizo en la botavara o unir cabos de igual mena; NUNCA debe usarse con cabos de distinta mena ni para esfuerzos dinámicos de seguridad.",
+      "Es el nudo obligatorio para amarrar la embarcación a los pilotes del muelle.",
+      "Sirve para unir cabos de acero con cabos de polipropileno flotante.",
+      "Se utiliza para remolcar embarcaciones a alta velocidad en el mar."
+    ],
+    "correct": 0,
+    "exp": "El nudo llano (reef knot) es plano y simétrico, ideal para aferrar rizos contra la botavara. Si se hace con cabos de distinto grosor o resbaladizos, se vuelca y se zafa con facilidad."
+  },
+  {
+    "q": "¿Qué es la \"boza\" de una embarcación auxiliar o chinchorro?",
+    "options": [
+      "El cabo firme fijado permanentemente a la proa del chinchorro utilizado para amarrarlo o remolcarlo.",
+      "El remo corto que se utiliza para maniobrar la popa en canales estrechos.",
+      "La defensa circular de goma que rodea el borde de la borda.",
+      "La válvula de inflado rápido de las cámaras neumáticas."
+    ],
+    "correct": 0,
+    "exp": "La boza es el cabo resistente de proa de un bote o lancha menor que sirve para mantenerlo amarrado al barco nodriza o al muelle."
+  },
+  {
+    "q": "¿Qué nudo marinero se debe utilizar para unir temporalmente dos cabos de DISTINTA mena (diferente grosor o material)?",
+    "options": [
+      "Vuelta de escota (simple o doble).",
+      "Nudo llano o cuadrado.",
+      "Ballestrinque doble con cote.",
+      "Nudo en ocho de tope."
+    ],
+    "correct": 0,
+    "exp": "La vuelta de escota abraza el seno del cabo más grueso con el cabo más fino, trabándolo con firmeza sin zafarse aunque haya diferencia notable de menas."
+  },
+  {
+    "q": "¿Qué precaución de seguridad fundamental se debe observar al trabajar con cabos de fibra sintética (nylon o dacron) sometidos a fuerte tracción?",
+    "options": [
+      "Mantenerse fuera de la línea de tiro directa para evitar el latigazo elástico mortal en caso de rotura o escape imprevisto.",
+      "Mojar continuamente el cabo con agua hirviendo para aumentar su elasticidad.",
+      "Sujetar el cabo con ambas manos desnudas sin guantes para sentir la vibración.",
+      "Cruzar las piernas sobre la línea para amortiguar el retroceso mecánico."
+    ],
+    "correct": 0,
+    "exp": "Las fibras sintéticas (especialmente el nylon) almacenan enorme energía elástica bajo tensión. Si el cabo se corta o se suelta, retrocede como un proyectil causando amputaciones o heridas fatales."
+  }
+]

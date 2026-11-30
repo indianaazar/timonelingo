@@ -1,0 +1,342 @@
+[
+  {
+    "q": "¿A qué normativa oficial internacional y nacional hace referencia la sigla RIPA (o RIPPA)?",
+    "options": [
+      "Reglamento Internacional para Prevenir los Abordajes en el Mar.",
+      "Registro Internacional de Prácticos y Puertos de Altura.",
+      "Régimen de Inspecciones Preventivas para Armadores.",
+      "Red Interamericana de Protección a la Pesca Artesanal."
+    ],
+    "correct": 0,
+    "exp": "El RIPA (COLREGs 1972) es el código de circulación marítima internacional que rige de forma obligatoria en todos los océanos, mares y ríos navegables del mundo."
+  },
+  {
+    "q": "Según la Regla 18 del RIPA, ¿cuál es el orden estricto de prioridades de paso entre diferentes categorías de buques en navegación libre (de mayor a menor derecho de paso)?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "1° Sin gobierno > 2° Maniobra restringida > 3° Dedicado a la pesca > 4° Buque de vela > 5° Propulsión mecánica.",
+      "1° Buque de vela > 2° Propulsión mecánica > 3° Pesca > 4° Maniobra restringida > 5° Sin gobierno.",
+      "1° Propulsión mecánica > 2° Vela > 3° Pesca > 4° Maniobra restringida > 5° Sin gobierno.",
+      "1° Maniobra restringida > 2° Vela > 3° Pesca > 4° Sin gobierno > 5° Propulsión mecánica."
+    ],
+    "correct": 0,
+    "exp": "Un barco a motor debe ceder el paso a veleros, pesqueros, buques con maniobra restringida y sin gobierno. Un velero solo tiene preferencia sobre los buques de motor, debiendo ceder a pesqueros en faena, maniobra restringida y sin gobierno."
+  },
+  {
+    "q": "Cuando dos buques de propulsión mecánica navegan \"de vuelta encontrada\" (de frente o casi de frente) con riesgo de colisión, ¿cómo deben maniobrar?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "Ambos buques deben caer a su propio estribor, para pasar babor con babor.",
+      "Ambos buques deben caer a su propio babor para pasar estribor con estribor.",
+      "El buque de menor porte da marcha atrás y el otro mantiene su rumbo.",
+      "Cae a babor el que va a favor de la corriente de marea."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 14: En situación de vuelta encontrada a motor, cada buque caerá a su estribor de modo que pasen babor con babor con total seguridad."
+  },
+  {
+    "q": "Dos barcos de propulsión mecánica navegan en rumbos que se cruzan con riesgo de abordaje. ¿Cuál de ellos debe apartarse y qué maniobra debe realizar?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "El que tenga al otro por su costado de estribor se apartará de su derrota, evitando cortarle la proa.",
+      "El que navegue a mayor velocidad tiene derecho de paso absoluto.",
+      "El buque más pequeño siempre debe dar marcha atrás.",
+      "Ambos deben reducir velocidad y mantener sus rumbos constantes."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 15: Situación de cruce a motor. Cede el paso el que ve al otro buque por su banda de estribor ('el de la derecha tiene paso'). Debe maniobrar a tiempo pasando preferentemente por la popa del otro."
+  },
+  {
+    "q": "Una embarcación alcanza a otra desde un sector situado a más de 22,5° a popa del través (sector de la luz de alcance). ¿Qué obligación impone el RIPA?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "Todo buque que alcance a otro se mantendrá siempre apartado de la derrota del buque alcanzado (sea a vela o a motor, y puede pasarlo por cualquier banda con seguridad).",
+      "El buque alcanzado debe reducir marcha y cambiar de rumbo para ceder el paso.",
+      "Si el alcanzante es un velero y el alcanzado es a motor, el barco a motor debe apartarse de inmediato.",
+      "Solo existe obligación de apartarse si el sobrepaso se efectúa por la banda de estribor."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 13: El buque alcanzante SIEMPRE está obligado a apartarse del buque alcanzado. Esta regla prevalece sobre cualquier otra categoría (incluso un velero alcanzando a un barco a motor debe apartarse)."
+  },
+  {
+    "q": "Dos veleros navegan a vela con riesgo de abordaje recibiendo ambos el viento por la misma banda. ¿Cuál de ellos debe apartarse?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "Se mantendrá apartado el velero que esté situado a barlovento.",
+      "Cederá el paso el velero que esté a sotavento.",
+      "Tiene preferencia el velero de menor superficie vélica.",
+      "Ambos veleros deben orzar al mismo tiempo hasta enfachar."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 12(a)(ii): Con la misma amura, 'Barlovento cede a Sotavento'. El barco a barlovento tiene mejor capacidad de maniobra y viento limpio, debiendo apartarse del de sotavento."
+  },
+  {
+    "q": "Dos veleros navegan a vela en rumbos de colisión recibiendo el viento por diferentes bandas. ¿Cuál debe ceder el paso?",
+    "img": "assets/boyas/Diapositiva2.PNG",
+    "options": [
+      "Cede el paso el velero amurado a babor (el que recibe el viento por su banda de babor).",
+      "Cede el paso el velero amurado a estribor.",
+      "Cede el paso el velero que navegue a mayor velocidad sobre el agua.",
+      "Ambos deben caer a babor inmediatamente."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 12(a)(i): Con amuras distintas, 'Babor cede a Estribor'. El barco amurado a estribor tiene preferencia absoluta de paso."
+  },
+  {
+    "q": "¿Qué arco de horizonte angular deben iluminar las luces de costado (verde a estribor y roja a babor) según el RIPA?",
+    "img": "assets/boyas/Diapositiva14.PNG",
+    "options": [
+      "112,5° cada una, desde la proa hasta 22,5° a popa del través de su respectiva banda.",
+      "180° continuos cubriendo todo el costado del buque.",
+      "135° orientados hacia el espejo de popa.",
+      "225° hacia el sector de proa."
+    ],
+    "correct": 0,
+    "exp": "Las luces de costado cubren 112,5° cada una (10 cuartas): desde la proa exacta hasta 22,5° detrás del través. Luz roja a babor y luz verde a estribor."
+  },
+  {
+    "q": "¿Cuáles son los sectores angulares reglamentarios de la luz de tope y de la luz de alcance según el RIPA?",
+    "img": "assets/boyas/Diapositiva15.PNG",
+    "options": [
+      "Luz de tope (blanca): 225° hacia proa; Luz de alcance (blanca): 135° hacia popa (sumando entre ambas los 360° del horizonte).",
+      "Luz de tope: 360° todo horizonte; Luz de alcance: 90° hacia la popa.",
+      "Luz de tope: 180° hacia estribor; Luz de alcance: 180° hacia babor.",
+      "Ambas luces cubren sectores idénticos de 112,5°."
+    ],
+    "correct": 0,
+    "exp": "La luz de tope blanca ilumina 225° hacia proa (cubriendo los dos sectores de las luces de banda: 112,5° + 112,5°). La luz de alcance blanca cubre los 135° restantes hacia popa."
+  },
+  {
+    "q": "¿Cuáles son las luces de condición nocturna que debe exhibir un buque restringido por su calado en navegación?",
+    "options": [
+      "Tres luces rojas todo horizonte dispuestas en línea vertical (además de sus luces de propulsión mecánica reglamentarias).",
+      "Dos luces rojas verticales todo horizonte sin luces de marcha.",
+      "Tres luces blancas verticales fijas en el palo de proa.",
+      "Dos luces amarillas intermitentes en la cruceta mayor."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 28: Un buque restringido por su calado ('constrained by draught') puede exhibir, además de sus luces de buque a motor, tres luces rojas todo horizonte en vertical ('tres rojas = restringido por calado')."
+  },
+  {
+    "q": "Cuando un buque iza durante el día DOS esferas (bolas) negras en línea vertical, ¿qué condición marinera está indicando?",
+    "img": "assets/boyas/Diapositiva19.PNG",
+    "options": [
+      "Que se encuentra \"Sin Gobierno\" por una avería excepcional y no puede maniobrar según el reglamento.",
+      "Que se encuentra fondeado en la rada interior.",
+      "Que se encuentra varado sobre un banco de arena.",
+      "Que está dedicado a la pesca de arrastre con redes."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 27(a): Un buque sin gobierno exhibe de día dos bolas negras en vertical. De noche exhibe dos luces rojas todo horizonte en vertical ('dos rojas = sin gobierno')."
+  },
+  {
+    "q": "¿Cuáles son las luces nocturnas y marcas diurnas que exhibe un buque con \"Capacidad de Maniobra Restringida\" por la naturaleza de su trabajo?",
+    "img": "assets/boyas/Diapositiva19.PNG",
+    "options": [
+      "De noche: tres luces todo horizonte verticales: Roja superior - Blanca central - Roja inferior. De día: Esfera - Rombo - Esfera en línea vertical.",
+      "De noche: dos luces verdes verticales. De día: tres banderas cuadradas amarillas.",
+      "De noche: tres luces blancas verticales. De día: dos conos unidos por la base.",
+      "De noche: dos luces rojas verticales y una blanca a popa. De día: tres rombos negros."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 27(b): Buque con maniobra restringida exhibe tres luces verticales todo horizonte: Roja - Blanca - Roja. De día exhibe en línea vertical la combinación: Bola negra - Rombo negro - Bola negra."
+  },
+  {
+    "q": "Al aproximarse de noche a una DRAGA trabajando en el canal que tiene una banda obstruida, ¿cómo indica visualmente qué banda está libre para pasar y cuál obstruida?",
+    "img": "assets/boyas/Diapositiva20.PNG",
+    "options": [
+      "Banda de paso libre: dos luces verdes verticales todo horizonte. Banda obstruida: dos luces rojas verticales todo horizonte.",
+      "Banda libre: luz blanca destellante. Banda obstruida: luz amarilla fija.",
+      "Banda libre: dos luces rojas verticales. Banda obstruida: dos luces verdes verticales.",
+      "Banda libre: farol tricolor a babor. Banda obstruida: luz blanca todo horizonte."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 27(d): Una draga u obra flotante con obstrucción exhibe: en la banda libre donde se puede pasar, DOS luces verdes verticales; en la banda obstruida donde no se debe pasar, DOS luces rojas verticales."
+  },
+  {
+    "q": "¿Qué luces facultativas puede exhibir un velero en el tope del palo durante la noche en adición a las luces de costado y alcance?",
+    "img": "assets/boyas/Diapositiva14.PNG",
+    "options": [
+      "Dos luces todo horizonte en línea vertical: ROJA la superior y VERDE la inferior (no combinables con el farol tricolor de tope).",
+      "Una luz blanca giratoria de alta intensidad y una luz roja fija.",
+      "Dos luces amarillas intermitentes en el estay de popa.",
+      "Tres luces verdes verticales fijadas en las crucetas."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 25(c): Un velero en navegación puede exhibir en el tope del mástil dos luces todo horizonte en vertical: ROJA la superior y VERDE la inferior ('rojo sobre verde'). Está prohibido usarlas junto al farol combinado tricolor."
+  },
+  {
+    "q": "¿Cuál es la diferencia obligatoria de luces de tope en buques de propulsión mecánica según su eslora sea menor o mayor a 50 metros?",
+    "img": "assets/boyas/Diapositiva15.PNG",
+    "options": [
+      "Menores de 50 m: llevan 1 sola luz blanca de tope a proa (225°); Mayores de 50 m: están obligados a llevar una SEGUNDA luz blanca de tope a popa y más alta que la de proa.",
+      "Menores de 50 m no llevan luces de tope; mayores de 50 m llevan dos luces rojas.",
+      "Mayores de 50 m llevan solo una luz blanca todo horizonte en el centro.",
+      "Menores de 50 m llevan dos luces de tope verdes y mayores dos blancas."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 23: Todo buque de propulsión mecánica exhibe luces de banda, alcance y una luz de tope a proa. Los buques de 50 m o más de eslora están obligados a exhibir una segunda luz de tope a popa y a mayor altura que la proel."
+  },
+  {
+    "q": "¿Qué luces reglamentarias puede exhibir una lancha o barco a motor de menos de 7 metros cuya velocidad máxima no supere los 7 nudos?",
+    "img": "assets/boyas/Diapositiva16.PNG",
+    "options": [
+      "Basta con exhibir una única luz blanca todo horizonte (360°), complementada si es posible con luces de costado.",
+      "Debe llevar obligatoriamente dos luces de tope y una luz de remolque amarilla.",
+      "Solo está obligada a encender una linterna de mano verde cuando se aproxime otro buque.",
+      "Debe llevar farol tricolor en el mástil y dos luces rojas verticales."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 23(d): Los barcos de propulsión mecánica menores a 7 metros con velocidad no superior a 7 nudos pueden exhibir simplemente una luz blanca todo horizonte visible en 360°."
+  },
+  {
+    "q": "Un velero navega con las velas desplegadas pero al mismo tiempo utiliza su motor para propulsarse durante el día. ¿Qué marca obligatoria debe exhibir?",
+    "img": "assets/boyas/Diapositiva22.PNG",
+    "options": [
+      "Un cono negro con el vértice apuntando hacia abajo, ubicado a proa en el lugar más visible.",
+      "Una esfera negra en el estay de proa.",
+      "Un rombo negro bicónico en la cruceta de estribor.",
+      "Dos conos negros unidos por la base en el tope del mástil."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 25(e): Una embarcación que navegue a vela pero que use simultáneamente propulsión mecánica se considera buque a motor y debe exhibir en proa un cono negro con el vértice hacia abajo."
+  },
+  {
+    "q": "¿Qué bandera internacional de señales debe izarse obligatoriamente para indicar que hay buzos sumergidos operando alrededor de la embarcación?",
+    "img": "assets/boyas/Diapositiva22.PNG",
+    "options": [
+      "La Bandera Alfa (blanca y azul cortada en cola de golondrina).",
+      "La Bandera Bravo (completamente roja).",
+      "La Bandera Quebec (completamente amarilla).",
+      "La Bandera Hotel (blanca y roja dividida verticalmente)."
+    ],
+    "correct": 0,
+    "exp": "La Bandera Alfa del Código Internacional significa: 'Tengo buzo sumergido; manténgase bien alejado de mí y navegue a poca velocidad'."
+  },
+  {
+    "q": "¿Qué señal acústica debe emitir una embarcación al aproximarse a un recodo o curva pronunciada de un río o canal donde la visibilidad está obstaculizada?",
+    "img": "assets/boyas/Diapositiva23.PNG",
+    "options": [
+      "Una pitada prolongada de 4 a 6 segundos de duración, que debe ser respondida con otra pitada prolongada por cualquier embarcación que se aproxime en sentido contrario.",
+      "Dos pitadas cortas de 1 segundo de duración para avisar caída a babor.",
+      "Tres pitadas prolongadas seguidas de toques de campana continuos.",
+      "Cinco pitadas cortas y rápidas de advertencia."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 34(e): Al aproximarse a un recodo o canal ciego sin visibilidad, se emitirá una pitada prolongada (4 a 6 segundos). Cualquier buque que se aproxime dentro del alcance acústico responderá con una pitada de igual duración."
+  },
+  {
+    "q": "En un canal angosto navegable, ¿qué maniobra comunica un buque que emite la señal fónica de dos pitadas largas seguidas de una corta ( — — • )?",
+    "options": [
+      "Pretendo alcanzarle por su banda de estribor.",
+      "Pretendo alcanzarle por su banda de babor.",
+      "Estoy de acuerdo con su maniobra de sobrepaso.",
+      "No comprendo sus intenciones y advierto peligro de colisión."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 34(c): Dos pitadas largas seguidas de una corta ( — — • ) significa: 'Pretendo alcanzarle por su banda de estribor'. Si fueran dos cortas al final ( — — • • ) sería por la banda de babor."
+  },
+  {
+    "q": "¿Qué significan la bandera \"N\" sobre la \"C\" del Código Internacional o la exhibición de una marca con una forma cuadrada y un círculo negro?",
+    "img": "assets/boyas/Diapositiva23.PNG",
+    "options": [
+      "Señales oficiales de socorro que expresan peligro inminente y necesidad de auxilio inmediato.",
+      "Aviso de fondeadero de cuarentena médica obligatoria.",
+      "Señal de práctico a bordo en navegación de estuario.",
+      "Aviso de regata deportiva en curso dentro del canal."
+    ],
+    "correct": 0,
+    "exp": "El Anexo IV del RIPA estipula que la señal 'Noviembre sobre Charly' (N sobre C) y la figura de una bandera cuadra que tenga encima o debajo una bola son señales universales de socorro marítimo."
+  },
+  {
+    "q": "¿Cuál es la función estricta del Canal 16 de VHF marino (156.800 MHz) en las radiocomunicaciones náuticas?",
+    "options": [
+      "Frecuencia internacional de socorro, urgencia, seguridad y llamada inicial; establecido el contacto se debe pasar inmediatamente a un canal de trabajo.",
+      "Canal exclusivo para conversaciones privadas y sociales entre embarcaciones deportivas.",
+      "Canal de transmisión continua de música y avisos comerciales de guarderías.",
+      "Canal reservado únicamente para buques de guerra en aguas territoriales."
+    ],
+    "correct": 0,
+    "exp": "El Canal 16 es la frecuencia universal de escucha y socorro. Está prohibido monopolizarlo para conversaciones: se llama, se confirma el enlace y se migra a un canal de trabajo interbarcos (ej. 68, 69, 71, 72)."
+  },
+  {
+    "q": "¿A qué niveles de prioridad corresponden respectivamente las llamadas radiotelefónicas de \"MAYDAY\", \"PAN PAN\" y \"SECURITÉ\"?",
+    "options": [
+      "MAYDAY: Socorro (peligro inminente de vida o hundimiento); PAN PAN: Urgencia (avería seria sin riesgo de vida); SECURITÉ: Seguridad (avisos a la navegación o meteorología).",
+      "MAYDAY: Solicitud de práctico; PAN PAN: Información de mareas; SECURITÉ: Permiso de atraque.",
+      "MAYDAY: Cierre de transmisión; PAN PAN: Mensaje privado; SECURITÉ: Control de baterías.",
+      "Las tres llamadas tienen exactamente la misma prioridad y se usan indistintamente."
+    ],
+    "correct": 0,
+    "exp": "Jerarquía de emergencia en VHF: 1° Mayday (socorro supremo), 2° Pan Pan (urgencia médica o remolque sin peligro inminente de vida), 3° Securité (seguridad de la navegación y alertas meteorológicas)."
+  },
+  {
+    "q": "En el Código Q náutico de radio VHF, ¿qué significan respectivamente los códigos QSL, QRV, QAP y QTH?",
+    "img": "assets/boyas/Diapositiva24.PNG",
+    "options": [
+      "QSL: Comprendido / Acuse de recibo; QRV: Estoy preparado / listo; QAP: Quedo a la escucha en frecuencia; QTH: Posición geográfica.",
+      "QSL: Ceso transmisión; QRV: Interferencia; QAP: Hora exacta; QTH: Emergencia médica.",
+      "QSL: Quién me llama; QRV: Canal de trabajo; QAP: Hombre al agua; QTH: Rumbo compás.",
+      "QSL: Silencio de radio; QRV: Batería baja; QAP: Marea bajando; QTH: Fin de comunicado."
+    ],
+    "correct": 0,
+    "exp": "En radiotelefonía: QSL = comprendido/copiado; QRV = estoy listo/preparado para recibir; QAP = permanezco a la escucha en esta frecuencia; QTH = mi posición geográfica o coordenadas."
+  },
+  {
+    "q": "¿Qué significan los códigos QRT, QTR, QRM, QRZ y QRA en el protocolo de comunicaciones?",
+    "img": "assets/boyas/Diapositiva24.PNG",
+    "options": [
+      "QRT: Ceso la transmisión / cierro estación; QTR: Hora exacta; QRM: Interferencia de otras estaciones; QRZ: ¿Quién me llama?; QRA: Nombre o distintivo de la estación.",
+      "QRT: Solicito remolque; QTR: Temperatura; QRM: Motor averiado; QRZ: Señal débil; QRA: Puerto de destino.",
+      "QRT: Peligro de colisión; QTR: Ráfagas; QRM: Canal libre; QRZ: Mayday recibido; QRA: Matrícula de casco.",
+      "QRT: Cambio de guardia; QTR: Calado; QRM: Radar encendido; QRZ: Auxilio; QRA: Tipo de velero."
+    ],
+    "correct": 0,
+    "exp": "QRT = cierro estación/finalizo transmisión; QTR = consulta o informe de hora exacta; QRM = interferencia por otras emisiones; QRZ = ¿quién me está llamando?; QRA = nombre o distintivo de llamada de la estación."
+  },
+  {
+    "q": "¿Cuáles son las señales distintivas de llamada (QRA) de las principales estaciones costeras de Prefectura Naval Argentina en el Río de la Plata y Delta?",
+    "img": "assets/boyas/Diapositiva25.PNG",
+    "options": [
+      "Buenos Aires: L2G (Lima 2 Golf); Delta: L9O (Lima 9 Oscar); San Isidro: L5J (Lima 5 Juliet); San Fernando: L5K (Lima 5 Kilo); Tigre: L5M (Lima 5 Mike); Olivos: L5I (Lima 5 India); La Plata: L5F (Lima 5 Foxtrot); Martín García: L5P (Lima 5 Papa).",
+      "Buenos Aires: BUE-1; Delta: DEL-2; San Isidro: ISI-3; San Fernando: FER-4; Tigre: TIG-5.",
+      "Buenos Aires: L1A; Delta: L2B; San Isidro: L3C; San Fernando: L4D; Tigre: L5E.",
+      "Buenos Aires: PNA-01; Delta: PNA-02; San Isidro: PNA-03; San Fernando: PNA-04."
+    ],
+    "correct": 0,
+    "exp": "Los distintivos internacionales de llamada (QRA) de las costeras de la PNA son esenciales para modular por radio: L2G Buenos Aires, L9O Delta, L5J San Isidro, L5K San Fernando, L5M Tigre, L5I Olivos, L5F La Plata y L5P Martín García."
+  },
+  {
+    "q": "¿Cómo se clasifican los incendios según el material involucrado y por qué está terminantemente contraindicado arrojar agua en los de tipo B y C?",
+    "options": [
+      "Clase A (sólidos), Clase B (combustibles líquidos/grasas) y Clase C (eléctricos con tensión); en B el agua esparce el combustible inflamado y en C conduce la electricidad electrocutando al operador.",
+      "Clase A (gasolina), Clase B (papel) y Clase C (madera); el agua genera vapores asfixiantes.",
+      "Clase A (metales), Clase B (plásticos) y Clase C (telas); el agua produce congelamiento instantáneo.",
+      "Todos los fuegos se extinguen arrojando baldes de agua dulce a presión."
+    ],
+    "correct": 0,
+    "exp": "En fuegos clase B (hidrocarburos) el agua hace que la nafta flote en llamas y se propague. En clase C (equipos eléctricos) el agua es conductora y electrocuta. En ambos casos se debe usar extintor de polvo químico ABC o dióxido de carbono (CO2)."
+  },
+  {
+    "q": "¿Qué dispone el Convenio Internacional MARPOL y la Ley Nacional 22.190 respecto al descarte de residuos plásticos y oleosos en las aguas?",
+    "options": [
+      "Prohíbe terminantemente arrojar cualquier tipo de plástico en cualquier circunstancia o distancia de la costa, y exige retener a bordo los residuos oleosos y de sentina para descargarlos en tierra.",
+      "Permite arrojar plásticos y aceites si la embarcación se encuentra a más de tres millas náuticas de la costa.",
+      "Solo aplica a buques mercantes extranjeros, quedando los veleros y lanchas totalmente exentos.",
+      "Autoriza el vaciado de sentinas con hidrocarburos durante la pleamar para facilitar su dilución."
+    ],
+    "correct": 0,
+    "exp": "El Anexo V de MARPOL prohíbe de forma absoluta arrojar plásticos al mar o ríos ('ni cerca ni lejos'). La Ley 22.190 prohíbe derrames de hidrocarburos, obligando a retener el agua de sentina oleosa para reciclarla en puerto."
+  },
+  {
+    "q": "¿Qué documentación legal obligatoria debe llevar consigo el timonel a bordo de una embarcación deportiva para navegar?",
+    "options": [
+      "Documento de identidad (DNI), Certificado Náutico Deportivo (carnet PNA vigente), Certificado de Matrícula en el R.E.Y. y Certificado de Seguridad con equipo completo.",
+      "Únicamente la cédula verde del automóvil del propietario y el recibo del seguro del club.",
+      "Boleto de compraventa del motor fuera de borda y factura de compra del ancla.",
+      "Las embarcaciones de recreo no requieren ninguna documentación por navegar en aguas libres."
+    ],
+    "correct": 0,
+    "exp": "Prefectura Naval Argentina exige a bordo: 1) DNI de tripulantes, 2) Carnet habilitante vigente según la categoría, 3) Certificado de Matrícula que acredita propiedad en el REY y 4) Certificado de Seguridad que certifica el equipamiento obligatorio."
+  }
+]

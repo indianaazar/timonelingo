@@ -1,0 +1,213 @@
+[
+  {
+    "q": "¿En qué sector de una carta náutica de proyección Mercator se deben medir SIEMPRE las distancias entre dos puntos?",
+    "options": [
+      "En la escala lateral de latitudes, a la altura media de los puntos a medir (1 minuto de latitud = 1 milla náutica).",
+      "En la escala horizontal de longitudes ubicada en los márgenes superior e inferior de la carta.",
+      "En cualquier cuadrícula interior multiplicando los centímetros de la regla por dos.",
+      "En el círculo graduado exterior de la rosa de los vientos más cercana."
+    ],
+    "correct": 0,
+    "exp": "En la proyección Mercator los meridianos no convergen hacia los polos, por lo que la escala de longitudes se distorsiona. Por ello, las distancias se miden ÚNICAMENTE en la escala de latitudes a la altura de la zona navegada (1' = 1 M = 1.852 m)."
+  },
+  {
+    "q": "¿Qué representa la cota de \"Cero de Cartas\" respecto a las profundidades impresas en la carta náutica?",
+    "options": [
+      "El plano de referencia o reducción de sondajes correspondiente al nivel de las más bajas bajamares medias ordinarias.",
+      "El nivel medio constante de las aguas medido a lo largo del año calendario.",
+      "La profundidad máxima alcanzada durante las mareas extraordinarias de tormenta.",
+      "La distancia promedio entre la superficie del agua y el fondo del quillote."
+    ],
+    "correct": 0,
+    "exp": "El Cero de Cartas es el plano hidrológico de reducción de sondajes. Las cifras de sonda de la carta indican el agua disponible en la bajamar más baja habitual; cualquier marea positiva se suma a este valor."
+  },
+  {
+    "q": "¿Cuáles son las coordenadas geográficas empleadas para definir la posición de un punto en las cartas Mercator?",
+    "options": [
+      "Latitud (distancia angular al Ecuador) y Longitud (distancia angular al meridiano de Greenwich).",
+      "Rumbo verdadero y distancia estimada en kilómetros desde el puerto de partida.",
+      "Marcación relativa a la costa y profundidad registrada por el escandallo.",
+      "Declinación magnética y variación anual calculada por el Servicio de Hidrografía."
+    ],
+    "correct": 0,
+    "exp": "La posición en el globo terrestre se define mediante latitud (norte o sur respecto al Ecuador) y longitud (este u oeste respecto al meridiano de origen en Greenwich)."
+  },
+  {
+    "q": "¿A partir de qué meridiano de referencia internacional se cuentan las longitudes geográficas?",
+    "options": [
+      "Del Meridiano de Greenwich (meridiano 0°), hacia el Este y hacia el Oeste hasta 180°.",
+      "Del meridiano del observador local hacia la línea internacional del cambio de fecha.",
+      "Del Meridiano de París hacia el meridiano antípoda de los polos geográficos.",
+      "De la línea del Ecuador terrestre dividida en husos horarios de doce horas."
+    ],
+    "correct": 0,
+    "exp": "Por convención internacional, el meridiano de origen (000°) es el meridiano de Greenwich en Londres. Las longitudes se miden de 0° a 180° al Este (E) o al Oeste (W)."
+  },
+  {
+    "q": "¿Desde dónde y en qué direcciones se miden los valores de latitud sobre la esfera terrestre?",
+    "options": [
+      "Desde el paralelo del Ecuador (0°), hacia el Norte (0° a 90° N) y hacia el Sur (0° a 90° S).",
+      "Desde el Polo Norte hacia el Polo Sur de 0° a 180° continuos.",
+      "Desde el paralelo de 45 grados hacia los polos magnéticos.",
+      "Desde el meridiano de Greenwich hacia los extremos cardinales este y oeste."
+    ],
+    "correct": 0,
+    "exp": "El Ecuador es el paralelo de origen (0°). La latitud se mide hacia el Norte o hacia el Sur hasta los polos (90° N y 90° S)."
+  },
+  {
+    "q": "¿Cuántos metros mide exactamente una milla náutica internacional y a qué equivale geodésicamente?",
+    "options": [
+      "Mide 1.852 metros y equivale a un minuto (1') de arco de meridiano terrestre (latitud).",
+      "Mide 1.000 metros y equivale a un segundo (1'') de arco del paralelo del Ecuador.",
+      "Mide 1.609 metros y equivale a una milla terrestre estatuaria de carretera.",
+      "Mide 2.000 metros exactos calculados a la altura media del nivel del mar."
+    ],
+    "correct": 0,
+    "exp": "Por definición náutica, 1 milla náutica = 1.852 metros = 1 minuto de arco de meridiano (escala de latitud). La milla terrestre es de 1.609 metros."
+  },
+  {
+    "q": "¿Cuántos minutos de arco ( ' ) componen un grado sexagesimal de latitud o longitud?",
+    "options": [
+      "60 minutos de arco (y cada grado de latitud equivale por tanto a 60 millas náuticas).",
+      "100 minutos decimales de arco geodésico.",
+      "360 minutos correspondientes a los grados del compás.",
+      "24 minutos equivalentes a las horas del día solar."
+    ],
+    "correct": 0,
+    "exp": "1 grado = 60 minutos de arco (60'). Como 1 minuto de latitud es 1 milla náutica, 1 grado de latitud en la carta equivale exactamente a 60 millas náuticas."
+  },
+  {
+    "q": "¿Cómo se miden los rumbos náuticos sexagesimales en la rosa de los vientos de una carta náutica?",
+    "options": [
+      "Desde el Norte (000°) en sentido horario hacia la derecha de 000° a 360° continuos.",
+      "Desde el Sur hacia el Este o hacia el Oeste en cuadrantes de 00° a 90°.",
+      "Desde el Este hacia el Oeste divididos en 24 horas y cuartas cardinales.",
+      "Desde la dirección de la proa hacia la banda de barlovento de 0° a 180°."
+    ],
+    "correct": 0,
+    "exp": "El sistema circular sexagesimal náutico mide los rumbos desde el Norte (000°/360°) en sentido de las agujas del reloj: Este = 090°, Sur = 180°, Oeste = 270°."
+  },
+  {
+    "q": "¿Qué diferencia a un \"cuarterón\" de una carta náutica costera o de recalada?",
+    "options": [
+      "Es una carta náutica a escala muy grande que representa con minucioso detalle un puerto, ensenada o fondeadero.",
+      "Es una carta esquemática de navegación oceánica que abarca continentes enteros.",
+      "Es un plano no cartografiado que solo contiene información meteorológica sin sondas.",
+      "Es una carta histórica en desuso reemplazada obligatoriamente por el GPS."
+    ],
+    "correct": 0,
+    "exp": "Los cuarterones son cartas náuticas de escala muy grande (p. ej. 1:10.000 o 1:25.000) diseñadas para maniobrar con máxima seguridad y precisión en accesos a puertos, radas y caletas."
+  },
+  {
+    "q": "¿Qué entendemos en navegación por un \"croquis náutico\"?",
+    "options": [
+      "Un plano o bosquejo orientativo útil pero sin la rigurosa precisión geodésica de una carta oficial.",
+      "Una carta digitalizada con certificación satelital de la Organización Marítima Internacional.",
+      "Un mapa terrestre con indicación de rutas para vehículos de apoyo en tierra.",
+      "El libro encuadernado que describe las corrientes marinas del litoral marítimo."
+    ],
+    "correct": 0,
+    "exp": "Un croquis es un esquema gráfico simplificado de una zona fluvial o lacustre, útil para conocimiento local pero que carece del rigor topográfico y geodésico de una carta náutica del SHN."
+  },
+  {
+    "q": "¿Qué publicación oficial edita el Servicio de Hidrografía Naval (SHN) para interpretar la simbología de las cartas náuticas?",
+    "options": [
+      "El catálogo \"Patrón de Signos, Abreviaturas y Términos\".",
+      "El Reglamento Internacional para Prevenir los Abordajes (RIPA).",
+      "El Código Internacional de Señales y Banderas de Regata.",
+      "El Régimen de la Navegación Marítima, Fluvial y Lacustre (REGINAVE)."
+    ],
+    "correct": 0,
+    "exp": "El Patrón de Signos, Abreviaturas y Términos del SHN (H-5000) es el manual oficial que decodifica cada símbolo de boya, faro, roca, naufragio, calidad de fondo y línea de sonda impreso en las cartas argentinas."
+  },
+  {
+    "q": "¿Qué publicación periódica mensual edita el SHN para mantener actualizadas las cartas náuticas y libros de faros?",
+    "options": [
+      "Avisos a los Navegantes.",
+      "Tablas de Marea Fluvial.",
+      "Boletín Meteorológico Semanal.",
+      "Registro Especial de Yates y Lanchas."
+    ],
+    "correct": 0,
+    "exp": "Los \"Avisos a los Navegantes\" se publican mensualmente para informar modificaciones en balizamiento, nuevos cascos a pique, dragados y correcciones permanentes o temporarias en las cartas náuticas."
+  },
+  {
+    "q": "¿Qué son los \"Derroteros\" editados por los servicios hidrográficos?",
+    "options": [
+      "Libros que describen detalladamente las costas, canales, accesos a puertos, peligros, meteorología y facilidades náuticas.",
+      "Cuadernos de bitácora donde el timonel anota los rumbos y velocidades de cada singladura.",
+      "Planillas de cálculo trigonométrico para resolver problemas de navegación astronómica.",
+      "Manuales de mecánica y despiece de motores marinos diésel y nafteros."
+    ],
+    "correct": 0,
+    "exp": "Los Derroteros son publicaciones náuticas descriptivas que complementan a las cartas, aportando detalles visuales de la costa, vientos locales, puntos notables de recalada y precauciones para entrar a puerto."
+  },
+  {
+    "q": "¿Cuáles son los instrumentos clásicos indispensables para trabajar en la mesa de cartas y trazar rumbos?",
+    "options": [
+      "Talco o regla transportador, reglas paralelas y compás de puntas secas.",
+      "Compás magnético de mano, cinta métrica metálica y goniómetro óptico.",
+      "Escuadra de carpintero, calibre de profundidad y nivel de burbuja.",
+      "Regla milimetrada plástica, transportador escolar semicircular y lápiz indeleble."
+    ],
+    "correct": 0,
+    "exp": "En la mesa de cartas se utiliza el talco (regla transportador) o las reglas paralelas para trasladar ángulos desde la rosa de la carta, y el compás de puntas secas para medir distancias en la escala de latitudes."
+  },
+  {
+    "q": "¿A qué se denomina \"navegación por estima\"?",
+    "options": [
+      "A calcular la posición aproximada del buque en función del rumbo navegado, la velocidad y el tiempo transcurrido desde un punto conocido.",
+      "A fondear en un puerto utilizando el ancla de mayor peso para no garrear durante la noche.",
+      "A situar la embarcación tomando marcaciones visuales simultáneas a tres faros costeros.",
+      "A gobernar el velero exclusivamente sintiendo la fuerza del viento aparente sobre el rostro."
+    ],
+    "correct": 0,
+    "exp": "La navegación por estima (dead reckoning) proyecta la posición futura o actual en la carta náutica sumando los vectores de rumbo y velocidad (D = V x t) a partir de la última posición fijada con certeza."
+  },
+  {
+    "q": "¿A qué llamamos \"practicaje\" en el ámbito de la navegación fluvial y de puertos?",
+    "options": [
+      "A la navegación a simple vista basada en la vasta experiencia y conocimiento visual minucioso de una zona o canal.",
+      "A las clases prácticas que se toman a bordo para obtener la habilitación de timonel.",
+      "A la navegación en solitario sin tripulantes de apoyo en cruceros de larga distancia.",
+      "Al remolque de buques de gran porte en canales angostos asistido por remolcadores."
+    ],
+    "correct": 0,
+    "exp": "El practicaje es el arte de gobernar y situar buques en aguas restringidas o canales difíciles apoyándose en el conocimiento exhaustivo del lugar (enfilaciones naturales, corrientes, rebufos y bajos fondos locales)."
+  },
+  {
+    "q": "En la carta náutica oficial H-153A (Colonia del Sacramento), ¿qué canal natural balizado permite el acceso resguardado entre la costa y la Isla San Gabriel?",
+    "img": "assets/boyas/Diapositiva12.PNG",
+    "options": [
+      "El Canal San Gabriel, protegido por la restinga y las islas López, balizado para embarcaciones hacia la bahía de Colonia.",
+      "El Canal Emilio Mitre, dragado a gran profundidad para buques portacontenedores de ultramar.",
+      "El Canal de Acceso al Puerto de Buenos Aires entre los kilómetros 0 y 12.",
+      "El Canal Martín García de paso internacional exclusivo para barcazas graneleras."
+    ],
+    "correct": 0,
+    "exp": "En la aproximación a Colonia del Sacramento (Carta H-153A), el Canal San Gabriel discurre al norte de la Isla San Gabriel y Farallón, sirviendo como vía de acceso resguardada hacia la bahía y muelle de Colonia."
+  },
+  {
+    "q": "En cartas náuticas como la H-118 del Río de la Plata, ¿qué representan los sectores poligonales con leyendas de \"Zona de Vertedero\" o \"Cables Submarinos\"?",
+    "img": "assets/boyas/Diapositiva11.PNG",
+    "options": [
+      "Áreas restringidas donde está terminantemente prohibido fondear por descargas de dragado o peligro de enganche en conducciones submarinas.",
+      "Sectores reservados para pruebas de velocidad máxima y esquí acuático los fines de semana.",
+      "Zonas de libre fondeo para cualquier embarcación deportiva sin necesidad de vigía.",
+      "Canales de aproximación rápida donde los veleros tienen prioridad sobre los mercantes."
+    ],
+    "correct": 0,
+    "exp": "Las cartas oficiales del SHN demarcan zonas de vertedero (donde las dragas arrojan refulado modificando los fondos) y trazas de tuberías o cables sumergidos. En estos sectores está prohibido fondear o fondear redes."
+  },
+  {
+    "q": "¿Cómo se calcula el alcance geográfico de visualización de un faro considerando la curvatura de la Tierra?",
+    "options": [
+      "D = 2,04 × (√m + √H) millas náuticas, donde 'm' es la altura del ojo del observador y 'H' la elevación de la luz del faro.",
+      "D = 1,852 × (m + H) metros lineales divididos por el coeficiente de refracción atmosférica.",
+      "D = (m × H) / 2 millas náuticas multiplicadas por la potencia en candelas del farol.",
+      "D = 3,14 × (m + H) kilómetros medidos desde el horizonte geográfico de la carta."
+    ],
+    "correct": 0,
+    "exp": "La fórmula náutica del alcance geográfico combina las distancias al horizonte visual del observador y del foco luminoso: D = 2,04 × (√elevación_observador + √altura_faro), expresando las alturas en metros y la distancia en millas náuticas."
+  }
+]

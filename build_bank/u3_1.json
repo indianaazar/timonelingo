@@ -1,0 +1,112 @@
+[
+  {
+    "q": "¿Cuál es la forma de casco más apta para lanchas a motor y embarcaciones de recreo rápidas?",
+    "options": [
+      "Casco con fondo en \"V\" (V profunda o moderada).",
+      "Casco de fondo redondo de desplazamiento lento.",
+      "Casco de fondo totalmente plano sin aristas.",
+      "Casco inflable tubular sin quilla rígida."
+    ],
+    "correct": 0,
+    "exp": "El casco en 'V' permite cortar las olas amortiguando los golpes (pantocazos) y proporciona sustentación hidrodinámica para salir a planeo con estabilidad de rumbo."
+  },
+  {
+    "q": "¿Cuáles son los cuatro tiempos o ciclos consecutivos en el funcionamiento de un motor marino de 4 tiempos?",
+    "options": [
+      "Admisión – Compresión – Expansión (o Combustión) – Escape.",
+      "Admisión – Aspiración – Expansión – Escape.",
+      "Explosión – Compresión – Expansión – Escape.",
+      "Aspiración – Inyección – Escape – Refrigeración."
+    ],
+    "correct": 0,
+    "exp": "Ciclo de 4 tiempos: 1) Admisión (entra mezcla o aire), 2) Compresión (el pistón sube comprimiendo), 3) Expansión/Combustión (fuerza motriz útil), 4) Escape (salen los gases quemados)."
+  },
+  {
+    "q": "En un motor naftero de 4 tiempos, ¿cómo se encuentran las válvulas de admisión y escape en el instante exacto en que salta la chispa en la bujía?",
+    "options": [
+      "Ambas válvulas se encuentran completamente cerradas para sellar la cámara de combustión.",
+      "La válvula de admisión abierta y la de escape cerrada.",
+      "La válvula de escape abierta y la de admisión cerrada.",
+      "Ambas válvulas se encuentran totalmente abiertas para ventilar los gases."
+    ],
+    "correct": 0,
+    "exp": "Al final de la compresión e inicio de la combustión, ambas válvulas deben estar herméticamente cerradas para que la enorme presión de los gases en expansión empuje el pistón hacia abajo."
+  },
+  {
+    "q": "¿Qué elemento o principio físico provoca el encendido del combustible en un motor marino diésel?",
+    "options": [
+      "La elevadísima temperatura alcanzada por el aire al ser fuertemente comprimido en el cilindro (autoencendido).",
+      "La chispa eléctrica generada periódicamente por la bujía de encendido.",
+      "La temperatura constante que mantiene la bujía de precalentamiento durante la marcha.",
+      "El calentamiento del líquido refrigerante que circula por la camisa de los cilindros."
+    ],
+    "correct": 0,
+    "exp": "En el motor diésel no hay bujía de chispa: el pistón comprime aire a gran presión alcanzando entre 500°C y 700°C; en ese instante el inyector pulveriza gasoil, que se enciende espontáneamente al contacto con el aire caliente."
+  },
+  {
+    "q": "Los motores marinos nafteros de cuatro tiempos tienen lubricación por cárter cerrado; ¿cómo se lubrican los motores de dos tiempos tradicionales?",
+    "options": [
+      "Mediante una mezcla calculada de nafta y aceite lubricante 2T disuelto en el propio combustible (usualmente al 2%).",
+      "Mediante una bomba de aceite que inyecta grasa pesada en la toma de agua salada.",
+      "No requieren lubricación alguna debido a que sus piezas internas giran sobre bujes de teflón.",
+      "Mediante la pulverización periódica de agua dulce en el conducto del carburador."
+    ],
+    "correct": 0,
+    "exp": "En el motor de 2 tiempos, los gases pasan por el cárter antes de entrar al cilindro. Por ello, el aceite lubricante debe ir mezclado con la nafta para lubricar el cigüeñal, biela y aros durante el paso del combustible."
+  },
+  {
+    "q": "En los motores diésel marinos, ¿cómo ingresa el combustible a los cilindros?",
+    "options": [
+      "Por medio de inyectores mecánicos o electrónicos de alta presión que atomizan el gasoil en forma de niebla fina.",
+      "Aspirado por depresión atmosférica a través de un carburador de flotante.",
+      "Mediante una manguera de baja presión conectada directamente a la lumbrera de admisión.",
+      "Por gravedad natural cayendo desde un tanque elevado ubicado sobre el motor."
+    ],
+    "correct": 0,
+    "exp": "La bomba inyectora entrega el gasoil a presiones superiores a 150-200 bar hacia los inyectores, los cuales pulverizan microgotas para una combustión completa y homogénea."
+  },
+  {
+    "q": "¿Por qué el combustible diésel (gasoil) se considera notablemente más seguro que la nafta en embarcaciones de navegación deportiva?",
+    "options": [
+      "Porque el gasoil tiene un punto de inflamación muy superior a 60°C y no genera vapores volátiles explosivos en la sentina a temperatura ambiente.",
+      "Porque el gasoil se apaga de inmediato al entrar en contacto con el oxígeno del aire.",
+      "Porque los tanques de gasoil son completamente inmunes a la corrosión marina.",
+      "Porque el gasoil no arde en ninguna circunstancia aunque se aplique fuego directo."
+    ],
+    "correct": 0,
+    "exp": "La nafta emite vapores altamente inflamables y más pesados que el aire que se acumulan en los fondos de la sentina esperando cualquier chispa eléctrica. El gasoil requiere alta temperatura y compresión para arder, siendo mucho más seguro."
+  },
+  {
+    "q": "¿En qué se diferencia el ciclo mecánico de un motor de 2 tiempos respecto a uno de 4 tiempos?",
+    "options": [
+      "El motor de 2T realiza los cuatro procesos en una sola vuelta de cigüeñal (360°); el de 4T requiere dos vueltas completas de cigüeñal (720°).",
+      "El motor de 2T no utiliza pistones ni bielas, basándose en turbinas rotativas.",
+      "El motor de 4T consume el doble de combustible por cada milla navegada.",
+      "El motor de 2T no produce gases de escape hacia el exterior de la embarcación."
+    ],
+    "correct": 0,
+    "exp": "En el 2T hay una carrera de trabajo (combustión) por cada vuelta del cigüeñal (360°); en el 4T hay una carrera de trabajo cada dos vueltas del cigüeñal (720°), lo que otorga al 4T mayor economía y durabilidad."
+  },
+  {
+    "q": "¿Qué ventaja dinámica proporciona un casco con \"fondo en V profunda\" al navegar con oleaje de proa frente a un casco de fondo plano?",
+    "options": [
+      "Corta y abre las olas de proa suavemente disipando la energía y evitando pantocazos violentos.",
+      "Permite alcanzar el doble de velocidad con la mitad de consumo de combustible.",
+      "Elimina por completo el calado permitiendo navegar en aguas de 20 centímetros de profundidad.",
+      "Impide que el barco escule o role ante olas laterales en el fondeadero."
+    ],
+    "correct": 0,
+    "exp": "La proa y fondo en V actúan como una cuña que hiende el agua progresivamente, amortiguando los impactos en navegación picada. El fondo plano ofrece gran sustentación pero golpea duramente (pantocazo)."
+  },
+  {
+    "q": "¿Qué diferencia al régimen de \"desplazamiento\" del régimen de \"planeo\" en una embarcación a motor?",
+    "options": [
+      "En desplazamiento el casco empuja y aparta el agua limitada por su velocidad crítica; en planeo la sustentación dinámica eleva el casco reduciendo el rozamiento.",
+      "En desplazamiento el barco vuela sobre la superficie y en planeo se sumerge por completo.",
+      "El desplazamiento se utiliza únicamente a vela y el planeo exclusivamente con motores diésel.",
+      "En planeo el barco pierde completamente la capacidad de gobierno del timón."
+    ],
+    "correct": 0,
+    "exp": "En desplazamiento el barco navega 'dentro' del agua y no puede superar su velocidad teórica de eslora. Al pasar al planeo, el fondo plano o en V genera sustentación hidrodinámica, el barco 'sube' sobre su propia ola y navega sobre la superficie a alta velocidad."
+  }
+]

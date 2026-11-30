@@ -1,0 +1,222 @@
+[
+  {
+    "q": "¿Qué nombre recibe el régimen de mareas característico del Río de la Plata que presenta dos bajamares y dos pleamares por día lunar?",
+    "options": [
+      "Régimen semidiurno.",
+      "Régimen diurno.",
+      "Régimen de sicigias puras.",
+      "Régimen fluvial constante."
+    ],
+    "correct": 0,
+    "exp": "En las costas argentinas y el Río de la Plata el régimen es semidiurno: en un ciclo de aproximadamente 24 horas y 50 minutos se registran dos pleamares (altas) y dos bajamares (bajas)."
+  },
+  {
+    "q": "¿Qué define con exactitud la \"duración de la marea\"?",
+    "options": [
+      "El tiempo transcurrido entre una bajamar y la pleamar siguiente (creciente) o entre una pleamar y la bajamar siguiente (bajante).",
+      "El momento exacto en que las aguas alcanzan su nivel más alto antes de comenzar a descender.",
+      "La cantidad de horas de luz solar disponibles para navegar con marea a favor.",
+      "El promedio anual de las alturas de agua registradas por el mareógrafo del puerto."
+    ],
+    "correct": 0,
+    "exp": "La duración de la marea es el intervalo de tiempo (generalmente cercano a 6 horas y 12 minutos en régimen semidiurno) que tarda el agua en subir o bajar entre dos extremos sucesivos."
+  },
+  {
+    "q": "¿A qué se llama \"amplitud de la marea\"?",
+    "options": [
+      "A la diferencia vertical de altura entre una pleamar y su bajamar correspondiente.",
+      "A la distancia horizontal que se desplaza la orilla durante el ciclo de marea.",
+      "Al ancho total navegable de un canal medido entre sus boyas laterales.",
+      "Al tiempo que tarda la masa de agua en cambiar el sentido de su corriente."
+    ],
+    "correct": 0,
+    "exp": "La amplitud es la diferencia métrica de altura vertical: Amplitud = Altura de Pleamar - Altura de Bajamar. Se expresa en metros o decímetros."
+  },
+  {
+    "q": "Durante las fases de Luna Nueva (novilunio) y Luna Llena (plenilunio), ¿qué mareas se producen y qué amplitud tienen?",
+    "options": [
+      "Mareas de sicigias (vivas), caracterizadas por tener las mayores amplitudes del ciclo mensual.",
+      "Mareas de cuadratura (muertas), caracterizadas por tener amplitudes mínimas y corrientes débiles.",
+      "Mareas astronómicas nulas sin variaciones perceptibles de nivel de agua.",
+      "Mareas diurnas anormales con una sola pleamar al mediodía."
+    ],
+    "correct": 0,
+    "exp": "En sicigias, el Sol, la Luna y la Tierra están alineados. Sus fuerzas de atracción gravitatoria se suman, provocando las pleamares más altas y las bajamares más bajas (máxima amplitud)."
+  },
+  {
+    "q": "Durante las fases de Cuarto Creciente y Cuarto Menguante, ¿qué tipo de mareas se originan?",
+    "options": [
+      "Mareas de cuadratura, que registran las menores amplitudes de marea debido a que las fuerzas del Sol y la Luna forman un ángulo recto.",
+      "Mareas de sicigia extraordinaria con riesgo inminente de inundaciones costeras.",
+      "Mareas de corriente invertida donde la bajante supera en velocidad a la creciente.",
+      "Mareas de resaca oceánica profunda con oleaje de fondo."
+    ],
+    "correct": 0,
+    "exp": "En cuadratura, las líneas Tierra-Luna y Tierra-Sol forman 90°. Sus atracciones se contrarrestan parcialmente, generando pleamares moderadas y bajamares poco profundas (mínima amplitud)."
+  },
+  {
+    "q": "¿A qué equivale la fórmula náutica del sondaje ( S = P + h )?",
+    "options": [
+      "Sondaje real (S) = Profundidad impresa en la carta (P) + Altura de la marea en ese instante (h).",
+      "Sondaje real (S) = Calado del buque (P) - Altura del mástil sobre la línea de flotación (h).",
+      "Sondaje real (S) = Presión barométrica (P) + Humedad relativa ambiente (h).",
+      "Sondaje real (S) = Velocidad de avance (P) × Tiempo estimado de navegación (h)."
+    ],
+    "correct": 0,
+    "exp": "La profundidad total de agua en un momento dado (Sonda) es igual a la cota del fondo respecto al Cero de Cartas (P) más la altura de marea instantánea sobre el Cero (h): S = P + h."
+  },
+  {
+    "q": "Al sondear con el escandallo se obtiene una profundidad de 3,00 m. Si la carta náutica marca en ese punto una profundidad (P) de 2,20 m, ¿cuál es la altura de marea (h) en ese instante?",
+    "options": [
+      "0,80 m.",
+      "5,20 m.",
+      "1,20 m.",
+      "0,40 m."
+    ],
+    "correct": 0,
+    "exp": "Despejando de S = P + h: h = S - P = 3,00 m - 2,20 m = 0,80 m sobre el Cero de Cartas."
+  },
+  {
+    "q": "Un velero cala 1,50 m. La profundidad crítica de la carta en un paso bajo es 1,40 m y la marea mínima prevista en la bajamar es de 0,30 m. ¿Cuánto margen bajo la quilla quedará al cruzar?",
+    "options": [
+      "0,20 m (20 centímetros).",
+      "0,50 m (50 centímetros).",
+      "0,10 m (10 centímetros).",
+      "No hay margen: el barco varará por faltarle 10 cm."
+    ],
+    "correct": 0,
+    "exp": "Agua total disponible: S = P + h = 1,40 m + 0,30 m = 1,70 m. Margen bajo la quilla = Sonda total - Calado = 1,70 m - 1,50 m = 0,20 m de resguardo."
+  },
+  {
+    "q": "¿Qué son las \"isobatas\" en una carta de navegación?",
+    "options": [
+      "Líneas continuas que unen puntos de igual profundidad o sondaje respecto al Cero de Cartas.",
+      "Líneas sinuosas que unen puntos de igual presión atmosférica barométrica.",
+      "Líneas geodésicas que unen puntos de idéntica declinación magnética.",
+      "Trazas reglamentarias que delimitan los canales de acceso exclusivo a prácticos."
+    ],
+    "correct": 0,
+    "exp": "Las isobatas son las curvas de nivel submarinas: unen puntos de igual profundidad respecto al plano de reducción de la carta (ej. isobata de 2 m, 5 m, 10 m)."
+  },
+  {
+    "q": "¿Incluyen las Tablas de Marea oficiales editadas por el SHN los efectos producidos por los vientos y la presión atmosférica?",
+    "options": [
+      "No; las tablas son cálculos puramente astronómicos basados en las órbitas del Sol y la Luna, debiendo sumar o restar el efecto meteorológico real.",
+      "Sí; incorporan las predicciones meteorológicas estacionales con doce meses de anticipación.",
+      "Solo en las costas marítimas atlánticas, pero no en el Río de la Plata.",
+      "Sí, pero únicamente corrigen por la temperatura del agua de mar."
+    ],
+    "correct": 0,
+    "exp": "Las Tablas de Marea solo reflejan la marea astronómica teórica. En el Río de la Plata, un Pampero (SW) provoca bajantes extraordinarias y una Sudestada (SE) crecidas de varios metros que alteran las tablas drásticamente."
+  },
+  {
+    "q": "En las fórmulas de navegación y trazado de rumbos, ¿con qué signo algebraico se aplica la declinación magnética hacia el Oeste (W)?",
+    "options": [
+      "Con signo negativo ( - ).",
+      "Con signo positivo ( + ).",
+      "Con signo neutro invariable.",
+      "Se suma o resta aleatoriamente según el rumbo del barco."
+    ],
+    "correct": 0,
+    "exp": "Regla internacional de signos: Declinación e desvíos al Este (E) son positivos (+); declinación y desvíos al Oeste (W) son negativos (-)."
+  },
+  {
+    "q": "Navegamos a un Rumbo de Compás (Rc) de 120°. Si la declinación magnética de la zona es 7° W y el desvío del compás para ese rumbo es de -3°, ¿cuál es el Rumbo Verdadero (Rv) a trazar en la carta?",
+    "options": [
+      "110°.",
+      "130°.",
+      "124°.",
+      "116°."
+    ],
+    "correct": 0,
+    "exp": "Fórmula fundamental: Rv = Rc + d + dm = 120° + (-3°) + (-7°) = 120° - 10° = 110°."
+  },
+  {
+    "q": "Deseamos mantener un Rumbo Verdadero calculado, pero observamos que el viento produce un abatimiento de 10° hacia estribor. ¿Qué corrección debemos ordenar al timonel en el compás?",
+    "options": [
+      "Caer 10° a babor (restar 10° al compás) para contrarrestar el abatimiento lateral.",
+      "Caer 10° a estribor (sumar 10° al compás) para aumentar la velocidad.",
+      "Aumentar las revoluciones del motor manteniendo el rumbo inalterado.",
+      "Cazar las velas a crujía y dejar el timón en la vía."
+    ],
+    "correct": 0,
+    "exp": "Si el viento empuja el barco 10° hacia estribor, se debe gobernar 10° hacia babor (hacia el viento) para que el avance resultante coincida con la derrota proyectada."
+  },
+  {
+    "q": "Una carta náutica indica que la declinación magnética era de 5° 26' W en el año 1996, con una variación anual de 6' W (aumento al Oeste). ¿Cuál será la declinación en el año 2003?",
+    "options": [
+      "6° 08' W.",
+      "4° 44' W.",
+      "5° 32' W.",
+      "6° 32' W."
+    ],
+    "correct": 0,
+    "exp": "Años transcurridos: 2003 - 1996 = 7 años. Variación acumulada: 7 × 6' W = 42' W. Como aumenta al Oeste, se suma: 5° 26' W + 0° 42' W = 5° 68' W = 6° 08' W."
+  },
+  {
+    "q": "¿Qué instrumento náutico se utiliza a bordo para medir la velocidad de avance de la embarcación sobre el agua y la distancia navegada?",
+    "options": [
+      "La corredera (asociada al odómetro o cuentamillas).",
+      "El escandallo con cabo graduado.",
+      "El anemómetro de cazoletas.",
+      "El barógrafo de precisión."
+    ],
+    "correct": 0,
+    "exp": "La corredera (mecánica, de hélice o electrónica Doppler) mide la velocidad del barco en el agua en nudos y totaliza las millas navegadas en su odómetro."
+  },
+  {
+    "q": "¿Qué es un \"nudo\" náutico como unidad de medida?",
+    "options": [
+      "Una unidad de velocidad que equivale exactamente a una milla náutica recorrida en una hora (1 M/h = 1,852 km/h).",
+      "La distancia mínima entre dos boyas consecutivas de un canal.",
+      "La resistencia hidrodinámica del agua contra la orza de deriva.",
+      "La velocidad a la cual un velero alcanza el régimen de planeo."
+    ],
+    "correct": 0,
+    "exp": "Por convención internacional marítima: 1 nudo = 1 milla náutica por hora (1 M/h = 1.852 metros por hora)."
+  },
+  {
+    "q": "Estando a 35 millas náuticas de nuestro puerto de destino, ¿cuánto tardaremos en llegar si navegamos a una velocidad efectiva constante de 5 nudos?",
+    "options": [
+      "7 horas.",
+      "6 horas y media.",
+      "8 horas.",
+      "5 horas y 15 minutos."
+    ],
+    "correct": 0,
+    "exp": "Aplicando la fórmula de tiempo: Tiempo = Distancia / Velocidad = 35 millas / 5 nudos = 7 horas exactas."
+  },
+  {
+    "q": "Si en 4 horas de navegación comprobamos que el barco ha recorrido 16 millas náuticas sobre la derrota, ¿cuál ha sido la velocidad efectiva desarrollada?",
+    "options": [
+      "4 nudos.",
+      "5 nudos.",
+      "3,5 nudos.",
+      "6 nudos."
+    ],
+    "correct": 0,
+    "exp": "Velocidad = Distancia / Tiempo = 16 millas / 4 horas = 4 nudos (4 millas por hora)."
+  },
+  {
+    "q": "Se navega remontando un río a motor con una velocidad propia en el agua de 6 nudos. Si la distancia al puerto es de 40 millas y hay una corriente constante de proa de 2 nudos, ¿cuánto tiempo tomará el viaje?",
+    "options": [
+      "10 horas.",
+      "6 horas y 40 minutos.",
+      "8 horas.",
+      "12 horas y media."
+    ],
+    "correct": 0,
+    "exp": "Con corriente de proa de 2 nudos, la velocidad efectiva de avance sobre el fondo es: V_efectiva = 6 nudos - 2 nudos = 4 nudos. Tiempo = 40 millas / 4 nudos = 10 horas."
+  },
+  {
+    "q": "¿Cómo se llama en la cartografía y náutica argentina al ángulo horizontal formado entre el Norte de referencia y la visual a un punto notable en la costa?",
+    "options": [
+      "Demora.",
+      "Marcación.",
+      "Rumbo de superficie.",
+      "Enfilación de baliza."
+    ],
+    "correct": 0,
+    "exp": "En la reglamentación y uso naval argentino: Demora es el ángulo medido desde el Norte hasta la línea visual del objeto en tierra. Marcación es el ángulo medido desde la línea de proa del buque hasta el objeto."
+  }
+]

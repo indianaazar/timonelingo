@@ -1,0 +1,194 @@
+[
+  {
+    "q": "¿Qué nombre recibe el ancla de fondeo de patente caracterizada por su caña articulada basculante y uña en forma de reja de arado?",
+    "options": [
+      "Ancla C.Q.R. (o ancla de arado).",
+      "Ancla Danforth de cepo transversal.",
+      "Ancla de cuatro uñas (rezón).",
+      "Ancla Almirantazgo de brazos fijos."
+    ],
+    "correct": 0,
+    "exp": "El ancla CQR (arado) fue inventada por Sir Geoffrey Taylor. Su diseño articulado y uña pesada le permiten enterrarse eficazmente en fondos mixtos de arena, fango y piedra pequeña."
+  },
+  {
+    "q": "Si va a atracar con su embarcación en un muelle donde existe corriente de marea o viento apreciable, ¿cómo deberá encarar la maniobra?",
+    "options": [
+      "Con la proa navegando CONTRA la corriente (o viento), lo que permite mantener pleno gobierno a mínima velocidad respecto al muelle.",
+      "Navegando a favor de la corriente a máxima velocidad para no perder el rumbo.",
+      "Entrando perpendicular de proa en ángulo recto sin frenar la marcha.",
+      "Apagando el motor 100 metros antes y dejándose arrastrar por la corriente de popa."
+    ],
+    "correct": 0,
+    "exp": "Al aproximarse contra la corriente o viento, el flujo de agua continúa circulando sobre la pala del timón garantizando gobierno total, mientras la velocidad real de aproximación al muelle es mínima y suave."
+  },
+  {
+    "q": "¿En qué circunstancias marítimas se utiliza la maniobra de remolque denominada \"por largo\"?",
+    "options": [
+      "Para remolcar una embarcación en trayectos prolongados en mar abierto o aguas desabrigadas para amortiguar los tirones del oleaje.",
+      "Para maniobrar en el interior de dársenas reducidas y amarrar en marinas.",
+      "Únicamente cuando se remolcan embarcaciones neumáticas menores de 3 metros.",
+      "Cuando ambas embarcaciones van amarradas abarloadas casco contra casco."
+    ],
+    "correct": 0,
+    "exp": "El remolque por largo utiliza un cabo muy extenso para que su peso forme catenaria en el agua, absorbiendo como un resorte elástico los violentos tirones causados por las olas en navegación oceánica o abierta."
+  },
+  {
+    "q": "¿Qué longitud de CADENA completa se debe filar como regla marinera para fondear con buen tiempo y con mal tiempo?",
+    "options": [
+      "3 veces la profundidad con buen tiempo, y 5 veces la profundidad con mal tiempo.",
+      "Exactamente la misma profundidad de la sonda sin excedentes.",
+      "10 veces la profundidad con buen tiempo y 20 veces con tormenta.",
+      "El doble de la eslora del velero medida desde la proa a la popa."
+    ],
+    "correct": 0,
+    "exp": "Con línea de cadena pesada: 3 veces la profundidad con aguas calmas y 5 veces con vientos fuertes para asegurar que el tirón sobre el ancla sea horizontal sobre el fondo."
+  },
+  {
+    "q": "¿Qué longitud de línea de fondeo se debe largar si se utiliza CABO (o cabo mixto con un tramo corto de cadena)?",
+    "options": [
+      "5 veces la profundidad con buen tiempo, y de 7 a 10 veces la profundidad con mal tiempo.",
+      "3 veces la profundidad en cualquier condición de marea.",
+      "Una longitud fija de 15 metros independientemente del lugar.",
+      "La mitad del calado máximo de la embarcación."
+    ],
+    "correct": 0,
+    "exp": "Al ser el cabo mucho más liviano que la cadena, se necesita filar entre 5 y 10 veces la profundidad del lugar para que la línea no trabaje vertical y mantenga el ancla clavada."
+  },
+  {
+    "q": "¿Qué consecuencia inmediata ocurre si no se larga suficiente longitud de cabo o cadena al fondear para que se forme la \"catenaria\"?",
+    "options": [
+      "El cabo tira hacia arriba levantando la caña del ancla, provocando que se desprenda del fondo y garree.",
+      "La embarcación adquiere mayor velocidad de borneado alrededor del fondeadero.",
+      "El ancla se entierra tan profundamente que resulta imposible virarla con el molinete.",
+      "La cadena se enreda en la quilla provocando la rotura del eje del timón."
+    ],
+    "correct": 0,
+    "exp": "La catenaria es la curva combada que forma la línea por su propio peso. Si es corta, la tracción es vertical, levantando la caña del ancla y haciéndola garrear (arrastrarse sin clavar)."
+  },
+  {
+    "q": "¿Para qué se fondea a veces utilizando un \"orinque\" con su boyarín unido a la cruz del ancla?",
+    "options": [
+      "Para señalizar la posición exacta del ancla en superficie y poder destrabarla tirando de la cruz si se engancha en piedras o cadenas.",
+      "Para impedir que la cadena de fondeo toque el fondo y se ensucie de fango.",
+      "Para permitir que el ancla flote libremente sobre la superficie del agua.",
+      "Para medir de forma automática la profundidad del fondeadero mediante ultrasonido."
+    ],
+    "correct": 0,
+    "exp": "El orinque es un cabo fino atado a la cruz del ancla con una pequeña boya. Si el ancla se enroca bajo una piedra o cadena ajena, cobrando del orinque se invierte la fuerza y se libera fácilmente."
+  },
+  {
+    "q": "Si un barco queda varado en marea bajante y no consigue zafar con su propia máquina, ¿qué maniobra de fondeo debe realizar de inmediato?",
+    "options": [
+      "Tender inmediatamente un ancla hacia aguas más profundas con el chinchorro para evitar que el oleaje lo empuje más a tierra y poder zafar al subir la marea.",
+      "Largar toda la cadena al fondo debajo de la quilla para aumentar el peso.",
+      "Acelerar el motor marcha adelante a fondo hasta perforar el banco de arena.",
+      "Cortar todos los cabos de a bordo y arrojarlos al agua para alivianar peso."
+    ],
+    "correct": 0,
+    "exp": "Fondear hacia aguas hondas (ancla por la popa o través) impide que las olas empujen el casco más adentro de la varadura y proporciona un punto firme de tracción con el molinete cuando la pleamar comience a levantar el barco."
+  },
+  {
+    "q": "Estando amarrado con el viento soplando fuertemente desde el río hacia el muelle (muelle a sotavento), ¿cómo se debe proceder para desatracar?",
+    "options": [
+      "Apartar la embarcación abriendo la proa o la popa mediante un spring y empuje de motor antes de intentar izar velas.",
+      "Izar inmediatamente la vela mayor en el muelle y cazarla a fondo.",
+      "Soltar todas las amarras al mismo tiempo y esperar a que el viento despegue el barco.",
+      "Remontar las amarras a mano corriendo por el muelle hacia barlovento."
+    ],
+    "correct": 0,
+    "exp": "Con muelle a sotavento el viento aplasta el barco contra el muelle. Se debe hacer firme un spring (de proa o popa) con defensas para pivotear el casco con el motor y despegar una banda antes de salir."
+  },
+  {
+    "q": "¿Por qué está terminantemente desaconsejado utilizar cabos de POLIPROPILENO en una línea de fondeo?",
+    "options": [
+      "Porque el polipropileno es un material flotante que no se hunde, no crea catenaria y corre grave riesgo de cortarse o enredarse en la propia hélice.",
+      "Porque es un material biodegradable que se disuelve en agua salada en pocas horas.",
+      "Porque es excesivamente pesado y sobrecarga la proa de la embarcación.",
+      "Porque atrae a los rayos durante las tormentas eléctricas marítimas."
+    ],
+    "correct": 0,
+    "exp": "El polipropileno flota en el agua. En un fondeo no pesa para crear catenaria horizontal y el seno flotante en superficie puede ser succionado por la hélice propia o de otros barcos."
+  },
+  {
+    "q": "¿Qué características de agarre distinguen a las anclas tipo Danforth en comparación con las de arado (CQR)?",
+    "options": [
+      "La Danforth tiene dos grandes uñas articuladas planas y cepo horizontal, ofreciendo un agarre formidable en fondos de arena y fango blando.",
+      "La Danforth está diseñada exclusivamente para trabarse entre rocas y corales duros.",
+      "La Danforth flota en el agua gracias a sus cámaras de aire internas estancas.",
+      "La Danforth no requiere cadena de fondeo en ninguna circunstancia."
+    ],
+    "correct": 0,
+    "exp": "El ancla Danforth es muy liviana y tiene un enorme poder de agarre en fondos sedimentarios (arena y lodo) gracias a sus palas basculantes anchas que se clavan al traccionar horizontalmente."
+  },
+  {
+    "q": "Un buque remolcador arrastra a otra embarcación en mar abierto y la longitud del remolque supera los 200 metros. ¿Qué luces y marcas obligatorias debe exhibir?",
+    "img": "assets/boyas/Diapositiva21.PNG",
+    "options": [
+      "De noche: 3 luces blancas de tope a proa en vertical + luz de remolque amarilla (135°) sobre la de alcance. De día: una marca bicónica (rombo negro) en ambos buques.",
+      "De noche: 2 luces de tope blancas + luz roja todo horizonte. De día: dos esferas negras en el remolcador.",
+      "De noche: 1 luz de tope blanca + una luz verde destellante. De día: una bandera cuadrada azul.",
+      "De noche: luces de buque fondeado. De día: dos conos unidos por la base."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 24: Remolque menor a 200 m exhibe 2 luces de tope en vertical; si SUPERA los 200 m exhibe TRES luces blancas de tope en vertical más la luz de remolque amarilla (135°). De día, ambos exhiben un rombo negro."
+  },
+  {
+    "q": "En una maniobra de remolque con longitud menor a 200 metros, ¿qué luces exhibe el buque remolcador y qué luces llevan los buques remolcados?",
+    "img": "assets/boyas/Diapositiva20.PNG",
+    "options": [
+      "El remolcador exhibe 2 luces blancas de tope a proa en vertical, luces de costado, alcance y luz amarilla de remolque. Los remolcados exhiben costados y alcance (NUNCA luces de tope).",
+      "Tanto el remolcador como el remolcado exhiben 3 luces de tope blancas en vertical.",
+      "El remolcador apaga sus luces de banda y enciende dos luces rojas todo horizonte.",
+      "El remolcado exhibe únicamente un farol tricolor en su proa."
+    ],
+    "correct": 0,
+    "exp": "Regla clave del RIPA: Los buques que son remolcados jamás exhiben luces de tope (blancas de 225°), únicamente exhiben luces de costado y luz de alcance a popa."
+  },
+  {
+    "q": "En un tren de remolque por empuje donde el remolcador y el buque empujado están unidos rígidamente en una unidad combinada, ¿cómo deben señalizarse visualmente?",
+    "img": "assets/boyas/Diapositiva21.PNG",
+    "options": [
+      "Se consideran un solo buque de propulsión mecánica y exhiben las luces de navegación reglamentarias correspondientes a su eslora total combinada.",
+      "El remolcador exhibe tres luces rojas verticales y el buque empujado dos luces amarillas.",
+      "Cada embarcación debe apagar todas sus luces para evitar encandilamientos.",
+      "El buque empujado lleva luces de fondeo y el empujador luces de pesca."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 24(b): Cuando un buque empujador y un buque empujado estén unidos rígidamente en una unidad combinada, se considerarán como un buque de propulsión mecánica único y exhibirán sus luces."
+  },
+  {
+    "q": "¿Qué luces y marcas obligatorias debe exhibir una embarcación de más de 50 metros de eslora que se encuentra fondeada durante la noche y el día?",
+    "img": "assets/boyas/Diapositiva17.PNG",
+    "options": [
+      "De noche: 1 luz blanca todo horizonte a proa y otra luz blanca similar a popa y más baja. De día: una esfera (bola) negra en la parte de proa.",
+      "De noche: dos luces rojas verticales fijas; de día: un cono negro con el vértice hacia abajo.",
+      "De noche: una sola luz blanca en el tope del palo; de día: dos rombos negros en la cruceta.",
+      "De noche: luces de navegación de costado encendidas; de día: bandera de fondeo azul."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 30: Buque fondeado de más de 50 m exhibe dos luces blancas de 360° (proa más alta, popa más baja). Si supera los 100 m de eslora, debe además iluminar sus cubiertas con las luces de trabajo. De día iza 1 bola negra a proa."
+  },
+  {
+    "q": "¿Qué señales visuales (luces de noche y marcas de día) identifican con exactitud a un buque VARADO de más de 12 metros de eslora?",
+    "img": "assets/boyas/Diapositiva18.PNG",
+    "options": [
+      "De noche: las luces de fondeo que le correspondan más DOS luces rojas todo horizonte en vertical. De día: TRES esferas (bolas) negras en línea vertical.",
+      "De noche: tres luces rojas todo horizonte fijas. De día: dos conos negros unidos por el vértice.",
+      "De noche: una luz blanca a proa y una verde a popa. De día: una bandera negra triangular.",
+      "De noche: cuatro luces blancas fijas en cubierta. De día: un rombo negro con dos conos."
+    ],
+    "correct": 0,
+    "exp": "RIPA Regla 30(d): Buque varado exhibe las luces de fondeo más dos luces rojas verticales todo horizonte. De día muestra tres bolas negras verticales ('tres bolas = buque varado')."
+  },
+  {
+    "q": "¿A qué velocidad reglamentaria debe ingresar y navegar una embarcación en el interior de un puerto, antepuerto o canal de acceso náutico?",
+    "options": [
+      "A la mínima velocidad de gobierno que permita mantener el control del timón sin generar olas ni rebufos peligrosos.",
+      "A la velocidad mínima de planeo para acortar el tiempo de permanencia en el canal.",
+      "A la velocidad máxima que permita la potencia del motor fuera de borda.",
+      "A velocidad variable acelerando en curvas y reduciendo en tramos rectos."
+    ],
+    "correct": 0,
+    "exp": "En radas, puertos y fondeaderos es obligatorio navegar a la mínima velocidad compatible con el buen gobierno para no crear oleaje que dañe embarcaciones amarradas ni altere instalaciones portuarias."
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "q": "En el Sistema de Balizamiento IALA B (aplicado en toda América), ¿cómo es la marca de tope y color de la boya lateral de babor?",
+    "img": "assets/boyas/Diapositiva5.PNG",
+    "options": [
+      "Un cilindro verde (casco verde con luz verde).",
+      "Un cono verde con el vértice hacia arriba.",
+      "Un cono rojo con el vértice hacia arriba.",
+      "Una esfera roja con luz blanca."
+    ],
+    "correct": 0,
+    "exp": "En IALA B, entrando a puerto: Babor = Marca cilíndrica verde (castillete o can), casco verde y luz verde con cualquier ritmo que no sea 2+1."
+  },
+  {
+    "q": "Según el Sistema IALA B, un barco que ingresa a puerto o remonta un río debe dejar las boyas laterales de color ROJO por su banda de...",
+    "img": "assets/boyas/Diapositiva5.PNG",
+    "options": [
+      "Estribor (regla nemotécnica SIR: Saliendo, Izquierda Roja).",
+      "Babor.",
+      "Cualquiera de las dos bandas indistintamente.",
+      "Debe navegar por el centro pasando exactamente sobre la boya."
+    ],
+    "correct": 0,
+    "exp": "Regla SIR: 'Saliendo, Izquierda Roja'. En consecuencia, al ENTRAR a puerto o remontar el río, la boya roja (cónica) queda a la derecha, sobre la banda de Estribor."
+  },
+  {
+    "q": "¿Qué características de color, marca de tope y luz tiene una boya de \"Peligro Aislado\"?",
+    "img": "assets/boyas/Diapositiva6.PNG",
+    "options": [
+      "Casco negro con una o más franjas horizontales rojas, marca de tope con 2 esferas negras superpuestas y luz blanca en grupo de 2 destellos.",
+      "Casco blanco con cruz roja, tope con un cono y luz roja fija.",
+      "Casco a franjas verticales rojas y blancas con una esfera roja y luz isofásica.",
+      "Casco amarillo con franjas negras, dos conos opuestos y luz blanca continua."
+    ],
+    "correct": 0,
+    "exp": "La marca de Peligro Aislado señala un obstáculo puntual (roca, casco a pique) con aguas navegables alrededor. Mnemotecnia del '2': 2 esferas negras de tope y luz blanca de 2 destellos Fl(2)."
+  },
+  {
+    "q": "Si durante la navegación nocturna observamos una boya con luz blanca que emite un grupo de 6 destellos rápidos seguidos de 1 destello largo ( 6 + 1 ), ¿qué boya es?",
+    "img": "assets/boyas/Diapositiva8.PNG",
+    "options": [
+      "Una boya Cardinal Sur (indicando que las aguas seguras están hacia el Sur de la boya).",
+      "Una boya de peligro aislado de bajo fondo.",
+      "Una boya Cardinal Norte de canal principal.",
+      "Una boya de aguas seguras de recalada."
+    ],
+    "correct": 0,
+    "exp": "Por la regla del reloj: Sur = 6 horas. La boya Cardinal Sur emite 6 destellos rápidos más 1 destello largo (para no confundirla con 5 o 7) seguido de oscuridad."
+  },
+  {
+    "q": "¿Qué regiones geográficas componen la Región de Boyado B de IALA en el mundo?",
+    "img": "assets/boyas/Diapositiva4.PNG",
+    "options": [
+      "Todo el continente americano (incluida la República Argentina), Japón, Corea del Sur y Filipinas.",
+      "Exclusivamente los mares interiores de Europa y el mar Mediterráneo.",
+      "Todos los océanos y continentes del hemisferio sur exclusivamente.",
+      "Únicamente los ríos de agua dulce de la cuenca amazónica y del Plata."
+    ],
+    "correct": 0,
+    "exp": "El sistema IALA divide al mundo en dos regiones: Región B (América, Japón, Corea y Filipinas) y Región A (Europa, África, Australia y resto de Asia)."
+  },
+  {
+    "q": "En un canal navegable nos encontramos con una boya de BIFURCACIÓN con franjas horizontales rojas y verdes. ¿Qué luz emite y cómo se reconoce el canal principal?",
+    "img": "assets/boyas/Diapositiva6.PNG",
+    "options": [
+      "Emite una luz verde o roja con ritmo compuesto de destellos en grupo (2 + 1), y la franja horizontal superior indica si el canal preferido va por babor o estribor.",
+      "Emite una luz blanca continua rápida y prohíbe pasar por cualquier costado.",
+      "Emite una luz amarilla fija y señala que solo pueden pasar buques de guerra.",
+      "Emite una señal sonora de campana sin emitir ninguna señal luminosa nocturna."
+    ],
+    "correct": 0,
+    "exp": "Las boyas de bifurcación marcan un canal que se divide en dos. Tienen ritmo luminoso compuesto (2+1). El color de la franja ancha superior define el canal principal o preferido."
+  },
+  {
+    "q": "¿Cómo se reconoce visualmente tanto de día como de noche una boya de \"Aguas Seguras\" (o de recalada)?",
+    "img": "assets/boyas/Diapositiva7.PNG",
+    "options": [
+      "Casco con franjas VERTICALES rojas y blancas, marca de tope de 1 esfera roja, y luz blanca isofásica, de ocultaciones o Morse letra 'A' ( . - ).",
+      "Casco amarillo liso con una cruz 'X' en el tope y luz amarilla fija.",
+      "Casco negro con franjas horizontales rojas y luz roja rápida continua.",
+      "Casco cónico rojo con un cono invertido y luz verde destellante."
+    ],
+    "correct": 0,
+    "exp": "Aguas Seguras es la única boya del sistema IALA con franjas verticales (rojas y blancas). Indica que a su alrededor se navega sin peligro. Su luz blanca puede ser isofásica, 1 destello largo c/10s o letra Morse 'A'."
+  },
+  {
+    "q": "¿Qué función cumplen las boyas de \"Señales Especiales\" y cómo se identifican según el sistema IALA?",
+    "img": "assets/boyas/Diapositiva7.PNG",
+    "options": [
+      "Indican zonas especiales de vertederos, cables submarinos, tomas de agua o recreación; tienen casco completamente amarillo, marca de tope en 'X' amarilla y luz amarilla.",
+      "Indican la presencia inmediata de buzos sumergidos en faena de rescate.",
+      "Señalan naufragios peligrosos ocurridos en las últimas veinticuatro horas.",
+      "Marcan el inicio obligatorio de canales dragados a más de 34 pies de profundidad."
+    ],
+    "correct": 0,
+    "exp": "Las señales especiales no guían la navegación en sí, sino configuraciones especiales de la zona (vertederos, tuberías, fondeaderos militares, carreras). Son totalmente amarillas con una 'X' en el tope."
+  },
+  {
+    "q": "¿Qué indica el nombre y orientación de una boya del Sistema Cardinal?",
+    "options": [
+      "Indica en qué cuadrante cardinal respecto a la boya encontraremos las aguas más navegables y seguras (por dónde se debe pasar).",
+      "Indica la dirección exacta desde donde sopla el viento dominante del lugar.",
+      "Señala hacia dónde se desplaza la corriente de marea en bajante.",
+      "Indica el rumbo compás que se debe mantener para llegar al puerto más cercano."
+    ],
+    "correct": 0,
+    "exp": "El cuadrante que nombra a la boya cardinal indica por dónde se debe navegar: para la Cardinal Norte se debe pasar al Norte de la boya; para la Cardinal Este, al Este; para la Sur, al Sur; y para la Oeste, al Oeste."
+  },
+  {
+    "q": "En las Marcas Cardinales, ¿cuál es la regla mnemotécnica del \"Reloj\" (12, 3, 6 y 9) para recordar la cantidad de destellos de su luz blanca?",
+    "img": "assets/boyas/Diapositiva10.PNG",
+    "options": [
+      "Norte = 12 horas (destellos continuos rápidos Q o VQ); Este = 3 horas (3 destellos); Sur = 6 horas (6 destellos + 1 largo); Oeste = 9 horas (9 destellos).",
+      "Norte = 1 destello; Este = 2 destellos; Sur = 3 destellos; Oeste = 4 destellos.",
+      "Norte = 6 destellos; Este = 9 destellos; Sur = 12 destellos; Oeste = 3 destellos.",
+      "Todas las cardinales tienen la misma cantidad de destellos diferenciándose únicamente por el color del destello."
+    ],
+    "correct": 0,
+    "exp": "La rosa de los vientos coincide con la esfera del reloj: Norte (12 hs = centelleo continuo ininterrumpido), Este (3 hs = 3 destellos), Sur (6 hs = 6 destellos + 1 destello largo), Oeste (9 hs = 9 destellos)."
+  },
+  {
+    "q": "¿Cómo se diferencian los conos de tope y la pintura del casco entre una Marca Cardinal Este y una Marca Cardinal Oeste?",
+    "img": "assets/boyas/Diapositiva9.PNG",
+    "options": [
+      "Este: 2 conos opuestos por la base (<>) y franjas negro-amarillo-negro; Oeste: 2 conos opuestos por la punta (><) y franjas amarillo-negro-amarillo.",
+      "Este: dos conos hacia arriba; Oeste: dos conos hacia abajo.",
+      "Este: color enteramente negro; Oeste: color enteramente amarillo.",
+      "Este: un cono rojo y uno verde; Oeste: dos cilindros negros."
+    ],
+    "correct": 0,
+    "exp": "Mnemotecnia geométrica: Este = conos por la base formando un rombo (<>), negro en los extremos. Oeste = conos enfrentados por las puntas formando una copa o 'cintura' (><), negro en el centro."
+  },
+  {
+    "q": "¿Cómo se identifica de día y de noche una boya Cardinal Norte?",
+    "img": "assets/boyas/Diapositiva8.PNG",
+    "options": [
+      "Casco negro arriba y amarillo abajo, 2 conos negros con los vértices apuntando hacia arriba, y luz blanca con destellos continuos rápidos (Q o VQ).",
+      "Casco amarillo arriba y negro abajo con dos conos hacia abajo y luz roja de 6 destellos.",
+      "Casco a franjas horizontales rojas y verdes con luz verde de 3 destellos.",
+      "Casco cilíndrico blanco con una cruz negra y luz blanca de 1 destello cada diez segundos."
+    ],
+    "correct": 0,
+    "exp": "Cardinal Norte: los conos apuntan hacia arriba (al Norte). Por tanto, el color negro va arriba y el amarillo abajo. Su luz blanca titila de forma continua e ininterrumpida (12 del reloj)."
+  },
+  {
+    "q": "¿En qué se diferencian las luces marítimas de \"destellos\" de las luces de \"ocultación\" en faros y balizas?",
+    "options": [
+      "En la luz de destellos el período de luz es menor que la oscuridad; en la de ocultación el período de luz es mayor que el eclipse de oscuridad.",
+      "En los destellos la luz es blanca y en las ocultaciones la luz es siempre verde.",
+      "Las luces de destellos se usan exclusivamente en boyas y las de ocultación en barcos.",
+      "No existe diferencia alguna: son términos sinónimos en náutica."
+    ],
+    "correct": 0,
+    "exp": "Destello (flashing): breves ráfagas de luz con eclipses largos de oscuridad. Ocultación (occulting): luz encendida de forma permanente que se apaga (se oculta) durante breves instantes."
+  },
+  {
+    "q": "¿Cómo son los intervalos de luz y oscuridad en una señal luminosa de carácter \"isofásica\"?",
+    "options": [
+      "Los períodos de luz y de oscuridad tienen exactamente la misma duración (50% luz y 50% oscuridad).",
+      "La luz permanece encendida nueve segundos y se apaga un segundo.",
+      "Emite tres destellos muy rápidos seguidos de quince segundos de sombra.",
+      "Cambia alternativamente de color blanco a rojo cada cinco segundos."
+    ],
+    "correct": 0,
+    "exp": "Isofásica (isophase) significa 'fases iguales': el tiempo que la luz está encendida es exactamente igual al tiempo que permanece apagada (p. ej. 2 s luz, 2 s oscuridad)."
+  },
+  {
+    "q": "¿A qué se llama una \"boya ciega\" en el lenguaje náutico y cartográfico?",
+    "options": [
+      "A una boya de señalización diurna que no posee linterna ni aparato luminoso nocturno.",
+      "A una boya que se ha soltado de su muerto y se encuentra a la deriva.",
+      "A una boya pintada con pintura negra reflectiva que solo se detecta por radar.",
+      "A una boya sumergida permanentemente a dos metros por debajo del agua."
+    ],
+    "correct": 0,
+    "exp": "Una boya ciega es un elemento de señalización que solo sirve de día por su forma y color, ya que no cuenta con luz nocturna de navegación."
+  },
+  {
+    "q": "¿En qué libro oficial editado por el Servicio de Hidrografía Naval están clasificadas todas las señales luminosas y balizas de la República Argentina?",
+    "options": [
+      "En el \"Libro de Faros y Señales Marítimas\".",
+      "En el Derrotero del Río de la Plata.",
+      "En el Catálogo de Cartas Náuticas de Ultramar.",
+      "En el Reglamento del Registro Especial de Yates."
+    ],
+    "correct": 0,
+    "exp": "El 'Libro de Faros y Señales Marítimas' (H-212) del SHN es la publicación oficial que detalla la posición geodésica, características de luz, alcance y altura de cada faro y boya de las costas argentinas."
+  }
+]

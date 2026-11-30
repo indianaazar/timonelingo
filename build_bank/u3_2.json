@@ -1,0 +1,112 @@
+[
+  {
+    "q": "¿Qué se define como una hélice de paso \"dextrógira\" en una embarcación con motor?",
+    "options": [
+      "La que gira en el sentido de las agujas del reloj (horario) mirando desde popa hacia proa cuando da avante.",
+      "La que gira en sentido antihorario mirando desde popa dando marcha adelante.",
+      "La que gira indistintamente en ambos sentidos sin cambiar de paso helicoidal.",
+      "La que se encuentra ubicada exclusivamente en la banda de estribor de catamaranes."
+    ],
+    "correct": 0,
+    "exp": "Mirando el barco desde popa: si la hélice gira en sentido horario para impulsar el barco hacia adelante (avante), es dextrógira (right-handed); si gira en sentido antihorario, es levógira."
+  },
+  {
+    "q": "¿Hacia qué sentido de giro rota una hélice marina \"levógira\" cuando propulsa la embarcación marcha adelante?",
+    "options": [
+      "Hacia la izquierda (en sentido antihorario) mirando desde popa hacia adelante.",
+      "Hacia la derecha (en sentido horario) mirando desde la cubierta de proa.",
+      "Gira en sentido horario en marcha avante y se traba en marcha atrás.",
+      "Gira en ángulo variable según la posición de la pala del timón."
+    ],
+    "correct": 0,
+    "exp": "Levógira (left-handed) gira en sentido contrario a las agujas del reloj (hacia la izquierda) para dar avante."
+  },
+  {
+    "q": "En un barco con un solo motor y hélice dextrógira, ¿hacia qué banda tiende a caer naturalmente la popa cuando se da máquina marcha atrás?",
+    "options": [
+      "La popa tiende a caer hacia BABOR (y la proa cae hacia estribor) por el efecto de las palas inferiores sobre el agua.",
+      "La popa tiende a caer hacia ESTRIBOR en línea recta uniforme.",
+      "El barco retrocede en línea recta perfecta sin desvío angular alguno.",
+      "La proa y la popa se hunden simétricamente en el agua sin rotación."
+    ],
+    "correct": 0,
+    "exp": "Al dar marcha atrás, la hélice dextrógira gira en sentido antihorario. La mayor densidad y resistencia del agua en la pala inferior empuja la popa hacia babor (efecto de rueda de paletas). Este comportamiento es clave para maniobrar al atracar."
+  },
+  {
+    "q": "¿Qué grave peligro se genera si se fuma, cocina, utiliza telefonía celular o se accionan llaves eléctricas durante la carga de combustible?",
+    "options": [
+      "Peligro inminente de explosión e incendio por la ignición de los vapores pesados de combustible acumulados en la sentina.",
+      "Riesgo de que el combustible se descomponga químicamente al contacto con ondas de radio.",
+      "Peligro de sulfatación acelerada en los bornes de las baterías marinas.",
+      "Riesgo de que la bomba de achique automática expulse combustible a presión."
+    ],
+    "correct": 0,
+    "exp": "Los vapores de nafta son más pesados que el aire y caen a los fondos del casco. Cualquier chispa de interruptor, teléfono, cigarrillo o llama piloto puede encender una mezcla explosiva instantánea."
+  },
+  {
+    "q": "¿Cómo debe dejarse la llave de paso de combustible luego de apagar el motor y amarrar o fondear la embarcación?",
+    "options": [
+      "En posición cerrada para evitar fugas, rebalses o inundación accidental del carburador y la sentina.",
+      "Completamente abierta para facilitar el próximo arranque en frío.",
+      "En posición intermedia de recirculación automática continua.",
+      "Conectada a la manguera de venteo de vapores del compartimento."
+    ],
+    "correct": 0,
+    "exp": "Cerrar la esclusa o llave de paso de combustible es una norma básica de seguridad náutica para aislar el tanque e impedir filtraciones o desbordes de combustible hacia el interior del barco."
+  },
+  {
+    "q": "Al prepararse para zarpar del muelle o amarradero, ¿qué secuencia de maniobra es obligatoria por seguridad?",
+    "options": [
+      "Arrancar el motor, verificar el chorro de refrigeración y comprobar el gobierno ANTES de largar las amarras.",
+      "Largar todas las amarras y alejar el barco a la deriva antes de intentar arrancar el motor.",
+      "Soltar primero el spring de proa y esperar a que la corriente aleje el casco del muelle.",
+      "Izar las velas de inmediato manteniendo el motor apagado y las amarras firmes."
+    ],
+    "correct": 0,
+    "exp": "Nunca se deben soltar las amarras sin tener el motor en marcha regular y habiendo verificado que refrigera bien y engrana avante y atrás. Si el motor falla sin amarras, el barco queda a la deriva contra otros cascos o el muelle."
+  },
+  {
+    "q": "¿Cuál es la función del \"filtro decantador\" en la línea de alimentación de combustible del motor?",
+    "options": [
+      "Separar por gravedad el agua de condensación y retener sedimentos pesados antes de que ingresen a la bomba inyectora o carburador.",
+      "Aumentar el octanaje de la nafta mediante aditivos magnéticos incorporados.",
+      "Enfriar el combustible antes de entrar a la cámara de combustión del motor.",
+      "Medir electrónicamente el consumo horario de litros por milla navegada."
+    ],
+    "correct": 0,
+    "exp": "El agua es más densa que el combustible y se deposita en el fondo del vaso de vidrio del decantador. El timonel puede verla y purgarla mediante el grifo inferior antes de que dañe los inyectores."
+  },
+  {
+    "q": "¿Qué problema operativo produce la presencia de una burbuja de aire en el circuito de combustible de un motor diésel?",
+    "options": [
+      "El motor se detiene o no arranca debido a que el aire se comprime en la cañería impidiendo que la bomba alcance la presión de inyección.",
+      "El motor duplica su velocidad de giro descontroladamente sin responder al acelerador.",
+      "Se produce un recalentamiento inmediato del rotor de la bomba de agua.",
+      "La batería sufre un cortocircuito permanente al accionar el motor de arranque."
+    ],
+    "correct": 0,
+    "exp": "Los líquidos son incompresibles; los gases son compresibles. Si entra aire a las cañerías diésel, la bomba solo comprime la burbuja y no abre los inyectores. Se debe purgar el circuito manualmente aflojando los purgadores."
+  },
+  {
+    "q": "¿Por qué es una buena práctica de mantenimiento preventivo mantener los tanques de combustible llenos durante periodos de inactividad?",
+    "options": [
+      "Para reducir el volumen de aire interior evitando la condensación de humedad ambiente en las paredes del tanque y la formación de agua.",
+      "Para aumentar el peso del barco y mejorar su estabilidad en el muelle.",
+      "Para evitar que el tanque de combustible flote dentro del compartimento.",
+      "Para impedir que los vapores de combustible se conviertan en líquido denso."
+    ],
+    "correct": 0,
+    "exp": "Un tanque semivacío contiene mucho aire húmedo que, con los cambios diarios de temperatura, se condensa en agua en las paredes metálicas, contaminando el combustible y oxidando el fondo del tanque."
+  },
+  {
+    "q": "En embarcaciones con motor náutico instalado dentro de borda (in-board), ¿qué precaución es obligatoria antes de dar arranque al motor?",
+    "options": [
+      "Encender el extractor forzado de aire de la sentina (blower) durante al menos 4 minutos y comprobar visualmente y por olfato la ausencia de vapores de nafta.",
+      "Acelerar la palanca de mando a fondo tres veces con el motor apagado.",
+      "Lavar la tapa de cilindros con agua dulce para retirar el polvo superficial.",
+      "Desconectar los bornes de las baterías auxiliares de servicio."
+    ],
+    "correct": 0,
+    "exp": "El extractor de sentina (blower) expulsa los vapores inflamables hacia el exterior. Encenderlo durante varios minutos y oler la sentina antes de activar el motor de arranque evita la clásica explosión de sentina."
+  }
+]

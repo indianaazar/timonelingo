@@ -1,0 +1,112 @@
+[
+  {
+    "q": "¿Qué válvula o elemento del casco debe estar obligatoriamente abierto antes de dar arranque al motor para evitar su recalentamiento inmediato?",
+    "options": [
+      "La esclusa o grifo de fondo de la toma de agua de refrigeración del motor.",
+      "La válvula de descarga del inodoro marino de proa.",
+      "El tapón de desagüe de fondo de la sentina exterior.",
+      "La válvula de venteo del tanque de aguas negras."
+    ],
+    "correct": 0,
+    "exp": "Si la toma de fondo de agua de mar está cerrada, el circuito de refrigeración no recibe caudal y el motor recalentará en menos de dos minutos, fundiendo el rotor de la bomba de agua."
+  },
+  {
+    "q": "¿Cómo verifica visualmente el timonel en los primeros segundos tras el arranque que el sistema de refrigeración del motor está operando correctamente?",
+    "options": [
+      "Comprobando que sale un chorro continuo de agua de refrigeración expulsado por el caño de escape o testigo exterior.",
+      "Tocando con la mano desnuda el múltiple de escape caliente.",
+      "Observando si el nivel del aceite sube por encima del límite máximo.",
+      "Comprobando que la aguja del voltímetro marque 24 voltios continuos."
+    ],
+    "correct": 0,
+    "exp": "El chorro de agua por el escape (o caño testigo en fuera de borda) confirma que la bomba está aspirando e impulsando agua a través de las camisas del bloque motor. Debe verificarse en los primeros 10-15 segundos."
+  },
+  {
+    "q": "¿Cómo deben dejarse las llaves de corte de baterías y las garrafas de gas licuado al desembarcar y amarrar el barco?",
+    "options": [
+      "Llaves de corte general de baterías en posición 'OFF' (cortadas) y garrafas de gas con sus válvulas herméticamente cerradas.",
+      "Baterías conectadas en paralelo permanente y garrafas abiertas con los mecheros encendidos.",
+      "Baterías sumergidas en agua dulce y garrafas guardadas dentro de la cabina de dormir.",
+      "Desconectando únicamente el cable del alternador de carga."
+    ],
+    "correct": 0,
+    "exp": "Cortar las baterías evita descargas parásitas, sulfatación y riesgo de cortocircuitos en la sentina mientras el barco está solo. Cerrar las garrafas impide acumulaciones de gas inflamable en el interior."
+  },
+  {
+    "q": "¿Cuáles son las herramientas mecánicas básicas e indispensables que conviene llevar siempre estibadas a bordo?",
+    "options": [
+      "Pinza universal, destornilladores plano y Phillips, llave francesa ajustable, llave sacabujías, juego de llaves fijas y navaja marinera.",
+      "Motosierra eléctrica, amoladora angular y nivel de burbuja de albañil.",
+      "Soldadora de arco voltaico, taladro de columna y micrómetro industrial.",
+      "Cinta métrica de costura, tijera de papel y pegamento escolar."
+    ],
+    "correct": 0,
+    "exp": "Una caja de herramientas básica para solucionar averías habituales de motor y jarcia debe contar con pinzas, llaves regulables y fijas, sacabujías, destornilladores, cinta aisladora y alambre."
+  },
+  {
+    "q": "¿Cuáles son los repuestos críticos del motor de recambio periódico que se deben llevar obligatoriamente como respeto a bordo?",
+    "options": [
+      "Rotores de goma para la bomba de agua (impellers), correas de alternador/bomba, filtros de combustible y aceite, bujías y fusibles.",
+      "Un cigüeñal nuevo, dos pistones forjados y una tapa de cilindros completa.",
+      "Un tanque de combustible metálico auxiliar y un eje de hélice de repuesto.",
+      "Dos cajas de cambios marinas y un juego de engranajes reductores."
+    ],
+    "correct": 0,
+    "exp": "El impeller de la bomba de agua, las correas trapezoidales y los filtros de combustible son las piezas que sufren mayor desgaste o atascos. Llevar repuestos y saber cambiarlos en el agua evita quedar a la deriva."
+  },
+  {
+    "q": "¿Por qué el rotor de goma de la bomba de agua de mar (impeller) NUNCA debe girar en seco sin agua?",
+    "options": [
+      "Porque el agua de mar actúa como refrigerante y lubricante de las aletas de goma; en seco la fricción térmica las destruye en pocos segundos.",
+      "Porque el aire comprime las aspas rompiendo el cuerpo de bronce de la bomba.",
+      "Porque se produce una inversión de polaridad en el alternador del motor.",
+      "Porque el caucho sintético se congela instantáneamente al girar en aire."
+    ],
+    "correct": 0,
+    "exp": "Las aletas de caucho del impeller frotan a alta velocidad contra la excéntrica de la bomba. Sin agua que las lubrique y enfríe, la fricción genera calor extremo que quema, quiebra y desintegra las palas de goma."
+  },
+  {
+    "q": "¿Por qué es una regla marinera dejar moderar el motor a ralentí (bajas revoluciones) durante 3 a 5 minutos antes de apagarlo luego de navegar a alta exigencia?",
+    "options": [
+      "Para permitir que el flujo de agua disipe gradualmente el calor residual, evitando que el líquido hierva en los conductos y deforme la tapa de cilindros.",
+      "Para consumir la totalidad de la nafta que queda en las cañerías del carburador.",
+      "Para recargar la batería de arranque al cien por ciento de su capacidad.",
+      "Para que el escape se enfríe y no produzca ruido en la marina."
+    ],
+    "correct": 0,
+    "exp": "Si se apaga el motor inmediatamente tras navegar a altas revoluciones, el agua deja de circular de golpe y el enorme calor del bloque hierve el refrigerante, pudiendo quemar la junta o fisurar la culata (choque térmico)."
+  },
+  {
+    "q": "¿Cuál es la función del \"ánodo de sacrificio\" (ánodo de zinc) instalado en la pata del motor o cerca de la hélice y el timón?",
+    "options": [
+      "Proteger las piezas metálicas vitales del casco y motor contra la corrosión galvánica, corroyéndose el zinc por ser un metal menos noble.",
+      "Aumentar la tracción hidrodinámica de las palas de la hélice en aguas saladas.",
+      "Filtrar las impurezas químicas y bacterias presentes en el agua de refrigeración.",
+      "Servir de contrapeso para equilibrar las vibraciones del eje propulsor."
+    ],
+    "correct": 0,
+    "exp": "Por electrólisis y corrosión galvánica en agua salada o dulce conductora, dos metales en contacto generan corriente. El zinc, al tener menor potencial electroquímico, se desgasta voluntariamente protegiendo el bronce, aluminio y acero del motor."
+  },
+  {
+    "q": "¿Qué acción inmediata debe realizar el timonel si suena la alarma acústica de alta temperatura del motor o deja de salir agua por el escape?",
+    "options": [
+      "Poner inmediatamente la palanca en neutro (punto muerto) y apagar el motor sin demora para evitar su fundición o daños graves.",
+      "Acelerar a fondo para que la velocidad del barco fuerce la entrada de agua.",
+      "Abrir el tapón de llenado de aceite del cárter para ventilar el vapor.",
+      "Continuar navegando durante 20 minutos hasta llegar al muelle de amarre."
+    ],
+    "correct": 0,
+    "exp": "Ante falta de refrigeración, la temperatura sube rápidamente a valores destructivos. Se debe apagar el motor en el acto para evitar que se agarroten los pistones (fundición), fondear si es necesario e inspeccionar la toma de mar y el impeller."
+  },
+  {
+    "q": "¿Dónde deben estibarse reglamentariamente las garrafas de gas licuado (GLP) a bordo de un barco?",
+    "options": [
+      "En un cofre estanco en cubierta exterior o popa, aislado del interior de la cabina y con desagüe por gravedad directo al exterior.",
+      "En el compartimento del motor junto a las baterías de arranque.",
+      "Debajo de las cuchetas del camarote de proa en cajas de madera.",
+      "En el fondo de la sentina central al lado de las bombas de achique."
+    ],
+    "correct": 0,
+    "exp": "El gas licuado de petróleo (butano/propano) es más denso que el aire: cualquier fuga se acumula en el fondo del barco como un líquido invisible. El cofre exterior con drenaje por gravedad asegura que cualquier escape caiga directamente al agua."
+  }
+]
